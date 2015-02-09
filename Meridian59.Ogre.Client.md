@@ -15,29 +15,39 @@ A new 3D client for the classic MMORPG <a href="http://www.meridian59.com">Merid
 ### Software
 You need to have at least Microsoft .NET 4.0 installed. Win8/8.1 have a decent version out of box installed. Windows 7 and Vista users may need to update their system to the latest version and for Windows XP <a href="http://www.microsoft.com/en-us/download/details.aspx?id=24872">this</a> is the last available one.
 
-## Downloads (for OpenMeridian/103)
+## Downloads
 <table>
 <tr>
-  <td>Version</td>
-  <td>Published</td>
-</tr>
-<tr>
-  <td><a href="https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.3.3/OgreClient.zip">1.0.3.3</a></td>
-  <td>2015/01/21</td>
+<td>
+  <b>OpenMeridian/103</b>
+  <table>
+  <tr>
+    <td>Version</td>
+    <td>Published</td>
+  </tr>
+  <tr>
+    <td><a href="https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.3.3/OgreClient.zip">1.0.3.3</a></td>
+    <td>2015/01/21</td>
+  </tr>
+  </table>
+</td>
+<td>
+  <b>Meridian59/101</b>
+  <table>
+  <tr>
+    <td>Version</td>
+    <td>Published</td>
+  </tr>
+  <tr>
+    <td><a href="https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.3.3/OgreClient-VANILLA.zip">1.0.3.3</a></td>
+    <td>2015/01/21</td>
+  </tr>
+  </table>
+</td>
 </tr>
 </table>
 
-## Downloads (for Meridian59/101)
-<table>
-<tr>
-  <td>Version</td>
-  <td>Published</td>
-</tr>
-<tr>
-  <td><a href="https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.3.3/OgreClient-VANILLA.zip">1.0.3.3</a></td>
-  <td>2015/01/21</td>
-</tr>
-</table>
+<a href="https://googledrive.com/host/0B-6rsj6uHlolX2pYSlVmV1BBdk0">All downloads</a>
 
 ## Changelog
 See <a href="https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre.Client-ChangeLog">wiki</a>
