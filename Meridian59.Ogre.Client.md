@@ -3,7 +3,7 @@
 ## Description
 This project contains a new 3D client for the MMORPG <a href="http://www.meridian59.com">Meridian 59</a>. The client currently still has alpha state - a lot of features are still missing. Except for a few 3D models (with particles) this client builds on the legacy (BGF, ROO, WAV) resources (which hopefully will change in the future). Make sure to check out the <a href="https://github.com/cyberjunk/meridian59-dotnet/wiki/Videos">videos</a>.
 
-<img src="https://googledrive.com/host/0B-6rsj6uHlolV2ZGMjNQLUZiLXc/ogreclient_newscreen1.PNG" alt="Screenshot2" />
+<img src="https://googledrive.com/host/0B-6rsj6uHlolV2ZGMjNQLUZiLXc/ogreclient_newscreen1.PNG" alt="Screenshot" />
 
 ## Requirements
 ### Hardware / OS
@@ -13,7 +13,7 @@ This project contains a new 3D client for the MMORPG <a href="http://www.meridia
   * A semi modern GPU (~Radeon HDxxxx, ~Nvidia Geforce 6, Intel?)
 
 ### Software
-You need to have at least Microsoft .NET 4.0 installed. Win8/8.1 have a decent version out of box installed. Windows 7 and Vista users may need to update their system to the latest version and for Windows XP [http://www.microsoft.com/en-us/download/details.aspx?id=24872 this] is the last available one.
+You need to have at least Microsoft .NET 4.0 installed. Win8/8.1 have a decent version out of box installed. Windows 7 and Vista users may need to update their system to the latest version and for Windows XP <a href="http://www.microsoft.com/en-us/download/details.aspx?id=24872">this</a> is the last available one.
 
 ## Downloads (for OpenMeridian/103)
 <table>
@@ -42,40 +42,6 @@ You need to have at least Microsoft .NET 4.0 installed. Win8/8.1 have a decent v
 </table>
 
 <a href="https://code.google.com/p/meridian59-dotnet/wiki/OgreClient_ChangeLog">ChangeLog</a>
-
-## Old Downloads (Mixed)
-|| *Version* || *Build* || *Resources* || *Published* ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Mogre.Client/1.0.0.2/net-4.0-x86/MogreClient.zip 1.0.0.2] || 715 || 187 || 2013/07/29 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Mogre.Client/1.0.0.3/net-4.0-x86/MogreClient.zip 1.0.0.3] || 715 || 187 || 2013/08/10 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Mogre.Client/1.0.0.4/net-4.0-x86/MogreClient.zip 1.0.0.4] || 716 || 187 || 2013/08/17 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Mogre.Client/1.0.0.5/net-4.0-x86/MogreClient.zip 1.0.0.5] || 716 || 187 || 2013/08/25 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.0.6/net-4.0-x86/OgreClient.zip 1.0.0.6] || 716 || 187 || 2013/09/12 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.0.7/net-4.0-x86/OgreClient.zip 1.0.0.7] || 716 || 187 || 2013/10/22 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.0.8/net-4.0-x86/OgreClient.zip 1.0.0.8] || 716 || 187 || 2013/11/04 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.0.9/net-4.0-x86/OgreClient.zip 1.0.0.9] || 716 || 187 || 2013/11/10 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.1.0/net-4.0-x86/OgreClient.zip 1.0.1.0] || 716 || 187 || 2013/11/14 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.1.1/net-4.0-x86/OgreClient.zip 1.0.1.1] || 716 || 187 || 2013/11/17 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.1.2/net-4.0-x86/OgreClient.zip 1.0.1.2] || 716 || 187 || 2013/11/20 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.1.3/net-4.0-x86/OgreClient.zip 1.0.1.3] || 716 || 187 || 2013/11/25 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.1.4/net-4.0-x86/OgreClient.zip 1.0.1.4] || 716 || 187 || 2013/11/30 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.1.5/net-4.0-x86/OgreClient.zip 1.0.1.5] || 5001 || 10008 || 2013/12/11 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.1.6/net-4.0-x86/OgreClient.zip 1.0.1.6] || 5001 || 10008 || 2013/12/13 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.1.7/net-4.0-x86/OgreClient.zip 1.0.1.7] || 9001 || 10010 || 2014/01/06 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.1.8/net-4.0-x86/OgreClient.zip 1.0.1.8] || 9001 || 10013 || 2014/02/07 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.1.9/net-4.0-x86/OgreClient.zip 1.0.1.9] || 9001 || 10013 || 2014/02/16 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.2.0/net-4.0-x86/OgreClient.zip 1.0.2.0] || 9001 || 10016 || 2014/02/22 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.2.1/net-4.0-x86/OgreClient.zip 1.0.2.1] || 9001 || 10016 || 2014/04/30 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.2.2/net-4.0-x86/OgreClient.zip 1.0.2.2] || 9001 || 10017 || 2014/07/13 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.2.3/net-4.0-x86/OgreClient.zip 1.0.2.3] || 9001 || 10016 || 2014/08/01 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.2.4/net-4.0-x86/OgreClient.zip 1.0.2.4] || 9001 || 10016 || 2014/08/18 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.2.5/net-4.0-x86/OgreClient.zip 1.0.2.5] || 9001 || 10016 || 2014/09/13 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.2.6/net-4.0-x86/OgreClient.zip 1.0.2.6] || 9001 || 10016 || 2014/09/30 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.2.7/OgreClient.zip 1.0.2.7] || 9001 || 10016 || 2014/10/12 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.2.8/OgreClient.zip 1.0.2.8] || 9001 || 10016 || 2014/10/23 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.2.9/OgreClient.zip 1.0.2.9] || 9001 || 10016 || 2014/10/31 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.3.0/OgreClient.zip 1.0.3.0] || 9001 || 10016 || 2014/11/20 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.3.1/OgreClient.zip 1.0.3.1] || 9001 || 10016 || 2014/12/03 ||
-|| [https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.3.2/OgreClient.zip 1.0.3.2] || 9001 || 10016 || 2014/12/20 ||
 
 ## How-To Run
  + Make sure you fulfill the requirements (Software/Hardware). See above.
@@ -264,4 +230,4 @@ The row of numeric keys (1-0) on the keyboard is assigned to ActionButtons 1-10 
 
 ## More Screenshots
 
-<img src="https://googledrive.com/host/0B-6rsj6uHlolV2ZGMjNQLUZiLXc/ogreclient_newscreen2.PNG" alt="Screenshot2" />
+<img src="https://googledrive.com/host/0B-6rsj6uHlolV2ZGMjNQLUZiLXc/ogreclient_newscreen2.PNG" alt="Screenshot" />
