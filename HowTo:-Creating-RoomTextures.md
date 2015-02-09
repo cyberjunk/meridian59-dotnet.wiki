@@ -1,5 +1,5 @@
 ## Introduction
-The the 3D client is able to load high-quality 32-Bit room-textures (stored in PNG) instead of the legacy 256 color textures (stored in BGF).
+<a href="https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre.Client">The new 3D client</a> is able to load high-quality 32-Bit room-textures (stored in PNG) instead of the legacy 256 color textures (stored in BGF).
 
 ## Rules
  * Name your PNG correctly (see output files of tool below)
