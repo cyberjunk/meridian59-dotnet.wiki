@@ -1,7 +1,7 @@
 ## Description
 
-SpellBot is a stand-alone miniclient which acts as a spell training bot.
-It will connect to a M59 server and automatically cast spells, rest, etc. You do NOT need any other client to use this.
+SpellBot is a stand-alone miniclient, which acts as a spell training bot.
+It will connect to a M59 server and automatically perform tasks such as casting spells and others. You do NOT need any other client to use this.
 
 <img src="https://googledrive.com/host/0B-6rsj6uHlolV2ZGMjNQLUZiLXc/spellbot.png" alt="Screenshot1" />
 
