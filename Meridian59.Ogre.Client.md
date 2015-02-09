@@ -27,8 +27,6 @@ You need to have at least Microsoft .NET 4.0 installed. Win8/8.1 have a decent v
 </tr>
 </table>
 
-<a href="https://code.google.com/p/meridian59-dotnet/wiki/OgreClient_ChangeLog">ChangeLog</a>
-
 ## Downloads (for Meridian59/101)
 <table>
 <tr>
@@ -41,7 +39,8 @@ You need to have at least Microsoft .NET 4.0 installed. Win8/8.1 have a decent v
 </tr>
 </table>
 
-<a href="https://code.google.com/p/meridian59-dotnet/wiki/OgreClient_ChangeLog">ChangeLog</a>
+## Changelog
+See <a href="https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre.Client-ChangeLog">wiki</a>
 
 ## How-To Run
  + Make sure you fulfill the requirements (Software/Hardware). See above.
