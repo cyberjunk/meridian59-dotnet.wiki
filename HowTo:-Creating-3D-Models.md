@@ -66,9 +66,9 @@ A 3D model requires an additional XML file with some meta-info. See examples bel
   * Some (most) objects require different poses and animations. You can get an idea of the required poses by examining the BGF frames, but these BGFs contain NO definition which frame-sequences build an animation (i.e. animation = walk). The mapping will be done through a yet missing block in the metainfo-xml which will map certain old animations (i.e. CYCLE group 3-8) to a 3D model animation (i.e. WALK).
 
 ## SOFTWARE
-  * Small viewer for .mesh files, also good for verification: [http://sourceforge.net/projects/ogremeshy/ OgreMeshy]
-  * Exporter from 3DS/Maya to .mesh: [http://www.ogremax.com/ OgreMaxExporter]
-  * NVIDIA DDS Tools/3DS Plugin: [https://developer.nvidia.com/legacy-texture-tools NVIDIA-Tools]
+  * Small viewer for .mesh files, also good for verification: <a href="http://sourceforge.net/projects/ogremeshy/">OgreMeshy</a>
+  * Exporter from 3DS/Maya to .mesh: <a href="http://www.ogremax.com/">OgreMaxExporter</a>
+  * NVIDIA DDS Tools/3DS Plugin: <a href="https://developer.nvidia.com/legacy-texture-tools">NVIDIA-Tools</a>
 
 ## EXAMPLES
 ### EXAMPLE 1: SINGLE MESH
@@ -111,47 +111,3 @@ A 3D model requires an additional XML file with some meta-info. See examples bel
   <td>/Resources/models-dev/barrel/barrel_barrel.png</td>
 </tr>
 </table>
- 
- * Use model/foldername for single meshname*
-
-### EXAMPLE 2: TWO SUBMESHES
-
-|| BGF File: || razshrub.bgf ||
-|| Model Folder: || razshrub ||
-|| 3DS File: || [https://meridian59-dotnet.googlecode.com/svn/trunk/Resources/models-dev/razshrub/razshrub.max razshrub.max] ||
-|| Material File: || [https://meridian59-dotnet.googlecode.com/svn/trunk/Resources/models/razshrub/razshrub.material razshrub.material] ||
-|| Meta XML: || [https://meridian59-dotnet.googlecode.com/svn/trunk/Resources/models/razshrub/razshrub.xml razshrub.xml] ||
-|| Mesh File: || [https://meridian59-dotnet.googlecode.com/svn/trunk/Resources/models/razshrub/razshrub.mesh razshrub.mesh] ||
-
-|| MainMesh Name: || bark ||
-|| Material Name: || razshrub/bark ||
-|| DiffuseTexture: || [https://meridian59-dotnet.googlecode.com/svn/trunk/Resources/models-dev/razshrub/razshrub_bark.png razshrub_bark.png] ||
-
-|| Submesh Name: || leaf ||
-|| Material Name: || razshrub/leaf ||
-|| DiffuseTexture: || [https://meridian59-dotnet.googlecode.com/svn/trunk/Resources/models-dev/razshrub/razshrub_leaf.png razshrub_leaf.png] ||
-
-
-### EXAMPLE 3: MULTICOLOR
-
-|| BGF File: || mushroom.bgf ||
-|| Model Folder: || mushroom ||
-|| 3DS File: || [https://meridian59-dotnet.googlecode.com/svn/trunk/Resources/models-dev/mushroom/mushroom.max mushroom.max] ||
-|| Material File: || mushroom.material ||
-|| Meta XML: || mushroom.xml ||
-|| Mesh File: || mushroom.mesh ||
-
-DEFAULT: RED/BLUE
-
-|| Material Name: || mushroom/mushroom ||
-|| DiffuseTexture: || [https://meridian59-dotnet.googlecode.com/svn/trunk/Resources/models-dev/mushroom/mushroom_mushroom.png mushroom_mushroom.png] ||
-
-PALETTE 171: BROWN/BROWN
-
-|| MainMesh Name: || mushroom1 ||
-|| Material Name: || mushroom/mushroom_color_171 ||
-|| DiffuseTexture: || [https://meridian59-dotnet.googlecode.com/svn/trunk/Resources/models-dev/mushroom/mushroom_mushroom_color_171.png mushroom_mushroom_color_171.png] ||
-
-|| Submesh Name: || mushroom2 ||
-|| Material Name: || mushroom/mushroom_color_171 ||
-|| DiffuseTexture: || [https://meridian59-dotnet.googlecode.com/svn/trunk/Resources/models-dev/mushroom/mushroom_mushroom_color_171.png mushroom_mushroom_color_171.png] ||
