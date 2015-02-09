@@ -1,4 +1,4 @@
-  * *Version 1.0.3.4* (SVN)
+  * *Version 1.0.3.4* (GIT)
     + Improvements to the renderer: more FPS, correct texture changes
     + Few new roomtextures provided by player Nathak
     + ...
