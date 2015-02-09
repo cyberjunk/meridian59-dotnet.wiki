@@ -17,9 +17,9 @@ You can use this <a href="https://googledrive.com/host/0B-6rsj6uHlolV2ZGMjNQLUZi
 <img src="https://googledrive.com/host/0B-6rsj6uHlolV2ZGMjNQLUZiLXc/roomextracter.PNG" alt="Screenshot1" />
 
 ## Steps for replacing a texture
-  * Chose a map to create textures for.
+  * Chose a ROO file to create textures for.
   * Use the tool above to extract the textures.
-  * Chose a texture which is not yet replaced
+  * Chose a texture which is not yet replaced.
   * Find a better, high quality variant from a free source (<a href="http://www.texturemate.com/">Link1</a> <a href="http://www.goodtextures.com">Link2</a> <a href="http://www.mb3d.co.uk/mb3d/maxTextures_Home_-_Free_Seamless_and_Tileable_High_Res_Textures.html">Link3</a>) that matches the style of the original image as much as possible.
   * Rotate the new image correctly (90°)
   * Cut or scale it to the aspect ratio of the original image.
