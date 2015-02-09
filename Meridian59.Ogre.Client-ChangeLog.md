@@ -1,9 +1,9 @@
-  * *Version 1.0.3.4* (GIT)
+  * **Version 1.0.3.4** (GIT)
     + Improvements to the renderer: more FPS, correct texture changes
     + Few new roomtextures provided by player Nathak
     + ...
 
-  * *Version 1.0.3.3* (2015/01/21)
+  * **Version 1.0.3.3** (2015/01/21)
     + Switched particles engine from ParticleFX to ParticleUniverse
     + Added snow weather effect
     + Upgraded to Visual Studio 2013
@@ -11,7 +11,7 @@
     + Compatible with Update 18 on 103
     + First version requiring DIFFERENT builds for 101/103
 
-  * *Version 1.0.3.2* (2014/12/20)
+  * **Version 1.0.3.2** (2014/12/20)
     + Fixed a bug with the new roomobject viewer not hightlightning all faction soldiers correctly.
     + Fixed a bug with a super-short movement animation replayed in case objects moved to their current location (=not moved).
     + Removed empty "Invite" tab from guild window
@@ -19,7 +19,7 @@
     + Partial support for snow textures
     + Updated resources to Update17 on 103
 
-  * *Version 1.0.3.1* (2014/12/03)
+  * **Version 1.0.3.1** (2014/12/03)
     + Improved render performance
     + Added chatcommand history (keyboard arrows up/down scroll last sent messages)
     + Adjusted projectile movement speeds to old client values, also fixed a bug with projectiles not reaching the player when moving.
@@ -31,7 +31,7 @@
     + More new roomtextures (provided by player Nathak)
     + Updated resources to Update16 on 103
 
-  * *Version 1.0.3.0* (2014/11/20)
+  * **Version 1.0.3.0** (2014/11/20)
     + Fixed a bug showing name of invisible players in trade-window
     + Added new config option "disable mipmaps". Use this ONLY if you have some texture issues with older GPUs (does not solve all and may decrease FPS)
     + Improved performance of legacy 2D object composing by GDI+.
@@ -42,7 +42,7 @@
     + Includes lots of awesome new room textures (provided by player Nathak)
     + Degraded caelum shaders (new sky/sun/moon) from ps_3_0 profile to ps_2_x (very old/low gpu may still crash at loadingbar->disable new sky in options)
 
-  * *Version 1.0.2.9* (2014/10/31)
+  * **Version 1.0.2.9** (2014/10/31)
     + Fixed a bug with the RETURN key not setting focus to chat input sometimes
     + Fixed startup crash of x64 build on Win7
     + Added game window icon
@@ -56,7 +56,7 @@
     + Added auto-move toggle key (numlock by default)
     + Other minor improvements
 
-  * *Version 1.0.2.8* (2014/10/23)
+  * **Version 1.0.2.8** (2014/10/23)
     + Fixed lots of small memory leaks
     + Improved optional preloading (see options, now done at loadingbar)
     + Added config option to disable "loop" sounds (these are most likely atmospheric)
@@ -70,7 +70,7 @@
     + Slightly adjusted some default positions and sizes of UI elements, as well as some transparencies.
     + Pressing RETURN at the chatprompt now gives input focus back to the game (was waiting for next input before)
 
-  * *Version 1.0.2.7* (2014/10/11)
+  * **Version 1.0.2.7** (2014/10/11)
     + Fixed admins/superdms and other playertypes hanging on ceiling
     + Supports some special gray colored objects like statues, stonetrolls and..
     + Supports all color modifications for weapons/armor/shields etc.
@@ -81,7 +81,7 @@
     + Slightly adjusted some new textcolors to new values
     + Contains a first preview of a new sky/sun/weather module (Caelum)
 
-  * *Version 1.0.2.6* (2014/09/30)
+  * **Version 1.0.2.6** (2014/09/30)
     + Fixed some issues with invisibility and the target window (hide name, hide image without DI, react correctly for detect invis etc.)
     + Fixed non working tooltips
     + Set minimum distance player has to stay away from wall more correctly to legacy client value.
@@ -93,7 +93,7 @@
     + Allow cut/copy/paste for selectable text/boxes (not chat)
     + Fixed missing MOTD message
 
-  * *Version 1.0.2.5* (2014/09/13)
+  * **Version 1.0.2.5** (2014/09/13)
     + Added support for the new chatcolors on 103 and Daenks new playercolor
     + Fixed non working invis effect on objects
     + Do not show invisible objects on minimap
@@ -103,7 +103,7 @@
     + New camera smoothening to reduce stuttering on mouse aiming
     + New config option to adjust mouse-aim-speed and keyrotate speed
 
-  * *Version 1.0.2.4* (2014/08/18)
+  * **Version 1.0.2.4** (2014/08/18)
     + Fixed some bugs with the 1. person player overlays
     + Supports orange objectnames for magic items
     + Fixed some chat issues with %d variables
@@ -112,7 +112,7 @@
     + Fixed a bug which prevented you from opening the buy window again when it was closed by ESC.
     + Added support for ObjectContents like content of guildhall chests or reagent bag.
 
-  * *Version 1.0.2.3* (2014/08/01)
+  * **Version 1.0.2.3** (2014/08/01)
     + Fixed key repeat rate in some UI inputs (chat..)
     + Allow grass decoration definitions in external file (grass.xml)
     + Fix key assignment code for action 14
@@ -126,13 +126,13 @@
     + Added playeroverlays (weapon/shield/...) when camera is zoomed into 1. person (first version, barely tested :) )
     + Resynced resource package with latest Update 11 on server 103
 
-  * *Version 1.0.2.2* (2014/07/13)
+  * **Version 1.0.2.2** (2014/07/13)
     + Fixed a bug which could crash the client on roomchange
     + You can now create a new avatar with this client and you can suicide an existing one. Still requires some beautification, but does basically work.
     + There are a few, new high-quality textures for tos adventurer hall shipping with this version. To demonstrate the capability of loading new roomtextures, additionally some of the grass floortextures have been replaced.
     + First version of a "decoration or map-improvement engine" which enables client-only small room decorations on floors. For now this is limited to grass on a few grass floor-textures (set intensity in options), but I will enhance this in future versions (Rocks & Dirt on roads, real tree replacements for wood-walls, real water for water-floors, ...)
 
-  * *Version 1.0.2.1* (2014/04/29)
+  * **Version 1.0.2.1** (2014/04/29)
     + Fixed a bug which prevented inserting numeric values in some textboxes
     + Added newsgroup/globe respond/new message
     + Added emote chatmessage
@@ -141,7 +141,7 @@
     + First version of a simple avatar creation wizard (preview, not yet fully working)
     + Added "withdraw" chatcommand to withdraw money from bank
 
-  * *Version 1.0.2.0* (2014/02/22)
+  * **Version 1.0.2.0** (2014/02/22)
     + Fixed a bug which prevented opening the object and player details window again, if it was closed by ESC key.
     + Fixed saving/loading of assigned ActionButtons from config
     + Added Exile button to Guild window
@@ -154,7 +154,7 @@
     + Adjusted for Update8 on 103
     + Ships with the DLLs from the proprietary dependencies (DX9/VS2012 runtime). This possibly makes installing them obsolete from now on (not yet fully tested).
 
-  * *Version 1.0.1.9* (2014/02/16)
+  * **Version 1.0.1.9** (2014/02/16)
     + Fixed a bug that crashed the client (related to avatar/room buffs)
     + Some parts of the guild window are now available (not complete)
     + Focus chatinput when pressing return without another window focused. Unfocus chatinput by pressing escape.
@@ -162,7 +162,7 @@
     + Allow selecting display in options (for dual/triple head systems). DO NOT MOVE THE GAMEWINDOW ACROSS SCREENS. This still crashes at least at next roomchange.
     + Allow disabling window-border in window-mode. Disable it and set resolution to your currently active display resolution to get so called "fullscreen without input lock".
 
-  * *Version 1.0.1.8* (2014/02/07)
+  * **Version 1.0.1.8** (2014/02/07)
     + Completely replaced Miyagi UI framework with CEGUI framework.
     + Fixed some issues on very fast systems
     + Allow globes reading (no writing yet)
@@ -170,10 +170,10 @@
     + Chat supporting Meridian 59 chatstyles
     + Lots of other overlay UI related changes.
 
-  * *Version 1.0.1.7* (2014/01/06)
+  * **Version 1.0.1.7** (2014/01/06)
     + Adjusted for Update5 on 103. Also should now survive updates completely (still depends on what was changed, the 3D client is not auto-updated, just server-related things).
 
-  * *Version 1.0.1.6* (2013/12/13)
+  * **Version 1.0.1.6** (2013/12/13)
     + Improved camera aiming (hide and restore cursor at old position)
     + Fixed a camera bug when switching windows tabs/minimizing the game window
     + Keeping an ActionButton hotkey pressed now repeats execution of the assigned element(s).
@@ -184,13 +184,13 @@
     + Improved NextTarget function (cares more about distance)
     + Show assigned keys on ActionButtons (kinda ugly...)
 
-  * *Version 1.0.1.5* (2013/12/11)
+  * **Version 1.0.1.5** (2013/12/11)
     + Refactored UI input injection (should fix a reported startup crash on some systems)
     + Adjustable movement & orientation update rates in launcher/config
     + Should now support updates of M59 legacy resources initiated by server.
     + Compatible with update 3 on 103
 
-  * *Version 1.0.1.4* (2013/11/30)
+  * **Version 1.0.1.4** (2013/11/30)
     + Fix walltextures on sectormove
     + Fix sectormove bug (appeared when affected by new move but was not finished with last one)
     + Supports height offsets for 2D objects like feys (and levers, ...). There might still be a bug with this.
@@ -201,7 +201,7 @@
     + Fixed visibility issues on some sectors/walls when moved (e.g. raza dungeon chamber)
     + Compatible with update 2 on 103
 
-  * *Version 1.0.1.3* (2013/11/25)
+  * **Version 1.0.1.3** (2013/11/25)
     + New key for closing focused window or untarget current target (default ESC)
     + Fixed ActionButton02 key assigning
     + Whiteout effect (dazzle)
@@ -213,7 +213,7 @@
     + Fix some trading UI issues and let user inspect offered items.
     + Fixed a bug which may not have shown all spells in the spelllist in case it was too many.
 
-  * *Version 1.0.1.2* (2013/11/20)
+  * **Version 1.0.1.2** (2013/11/20)
     + Now works with systems not having a soundcard (crashed before)
     + User created roomtextures don't need to be added to dummy.material anymore
     + Added rsc0000-103.rsb (fixes issues with update1 on server 103)
@@ -224,7 +224,7 @@
     + Highlight roomobject on mouseover
     + Trading with NPC and players
 
-  * *Version 1.0.1.1* (2013/11/17)
+  * **Version 1.0.1.1** (2013/11/17)
     + Highlight currently selected target in engine
     + Changed shadowform black to use shader
     + Added possible transparency for objects (25%, 50%, 75%)
@@ -236,7 +236,7 @@
     + Fix a camera bug
     + Colorize FPS/RTT
 
-  * *Version 1.0.1.0* (2013/11/14)
+  * **Version 1.0.1.0** (2013/11/14)
     + Don't try to run if vigor < 10
     + Fix a camera bug that could start rolling the world upside down.
     + Corrected sector move-speeds
@@ -248,7 +248,7 @@
     + Block movements between roomloading and roomobjectsloading (fixes a rare teleportation bug when changing rooms)
     + Fix login error for MD5 password hashes containing 0x00 bytes.
 
-  * *Version 1.0.0.9* (2013/11/10)
+  * **Version 1.0.0.9** (2013/11/10)
     + Fix some wallside-texture-changes
     + Handle left-mouse-click conflict between targeting/aiming by delay
     + Fix a bug that blocks you by low ceilings which should not.
@@ -260,7 +260,7 @@
     + Very simple "SplashNotifier" text (only for "Resting" right now).
     + Simple nightvision effect (lights need lots of tweaking in general)
 
-  * *Version 1.0.0.8* (2013/11/04)
+  * **Version 1.0.0.8** (2013/11/04)
     + Add movement collisions caused by ceilings
     + Music playback
     + Fixed some issues with shader (2D objects / map)
@@ -272,7 +272,7 @@
     + Performance improvements for rendering dynamic map parts (more FPS!)
     + Many small ones
 
-  * *Version 1.0.0.7* (2013/10/22)
+  * **Version 1.0.0.7** (2013/10/22)
     + New config-setting to allow specifying the maximum size of 2D object textures.
     + Iterate overlapping targets distance-ordered by keeping SelfCastModifier (ALT) pressed (left-clicking).
     + Prevent camera from pitch-over
@@ -281,10 +281,10 @@
     + Basic sector-movements (kraanan temple, brax elevator, ...).
     + Many small ones
 
-  * *Version 1.0.0.6* (2013/09/12)
+  * **Version 1.0.0.6** (2013/09/12)
     + No new features, but a complete remake of the used engine. The game no longer uses Mogre 1.7.3, but instead directly uses Ogre 1.9.0 . This required me to port two components from C# to C++ CLI, but now the game has a much safer future regarding it's engine.
 
-  * *Version 1.0.0.5* (2013/08/25)
+  * **Version 1.0.0.5** (2013/08/25)
     + Fixed/improved support for server-side walltexture changes
     + Improved visibility check
     + Safety on/off switch in bar at top
@@ -298,12 +298,12 @@
     + Basic support for projectiles! (fireballs, arrows, test your bonkstick!)
     + Many small fixes/improvements
 
-  * *Version 1.0.0.4* (2013/08/17)
+  * **Version 1.0.0.4** (2013/08/17)
     + Scrolling textures. The underworld and the water moves now!
     + Client side visibility checks! Please report any mismatch with official client (when an attack is possible in one but not in the other client)
     + NextTarget feature allowing you to switch between targets around you. Has big range for targets in front of you and small range for targets behind you. Also prefers to target guild enemies first!
 
-  * *Version 1.0.0.3* (2013/08/10)
+  * **Version 1.0.0.3** (2013/08/10)
     + No DebugForm in release builds anymore (-> use debug build).
     + Updated Miyagi component to new version.
     + New target panel showing your current target name and picture.
@@ -314,7 +314,7 @@
     + Support invalidation/re-requesting of info after server save cycle (keeps working after saves now).
     + Many small ones...
 
-  * *Version 1.0.0.2* (2013/07/29)
+  * **Version 1.0.0.2** (2013/07/29)
     + Redesign of info bar on top of screen
     + New icons for Actions
     + More actions (not all working)
