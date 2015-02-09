@@ -1,7 +1,7 @@
 # Meridian59.Ogre.Client
 
 ## Description
-This project contains a new 3D client for the MMORPG <a href="http://www.meridian59.com">Meridian 59</a>. The client currently still has alpha state - a lot of features are still missing. Except for a few 3D models (with particles) this client builds on the legacy (BGF, ROO, WAV) resources (which hopefully will change in the future). Make sure to check out the <a href="https://github.com/cyberjunk/meridian59-dotnet/wiki/Videos">videos</a>.
+A new 3D client for the classic MMORPG <a href="http://www.meridian59.com">Meridian 59</a> and <a href="http://openmeridian.org">OpenMeridian</a>. The client still has alpha state, but it has become almost fully playable by now. Except for a few 3D models (with particles) and some new roomtextures this client builds on the legacy (BGF, ROO, WAV) resources. Make sure to check out the <a href="https://github.com/cyberjunk/meridian59-dotnet/wiki/Videos">videos</a>.
 
 <img src="https://googledrive.com/host/0B-6rsj6uHlolV2ZGMjNQLUZiLXc/ogreclient_newscreen1.PNG" alt="Screenshot" />
 
@@ -10,7 +10,7 @@ This project contains a new 3D client for the MMORPG <a href="http://www.meridia
   * Windows XP or later
   * A SSE2 capable CPU (Intel P4/AMD Athlon64 - or later)
   * 32-Bit color displaysettings
-  * A semi modern GPU (~Radeon HDxxxx, ~Nvidia Geforce 6, Intel?)
+  * A moderate powerful GPU (Radeon HD / Geforce 8 / Intel HD)
 
 ### Software
 You need to have at least Microsoft .NET 4.0 installed. Win8/8.1 have a decent version out of box installed. Windows 7 and Vista users may need to update their system to the latest version and for Windows XP <a href="http://www.microsoft.com/en-us/download/details.aspx?id=24872">this</a> is the last available one.
