@@ -3,33 +3,41 @@
 SpellBot is a stand-alone miniclient which acts as a spell training bot.
 It will connect to a M59 server and automatically cast spells, rest, etc. You do NOT need any other client to use this.
 
+<img src="https://googledrive.com/host/0B-6rsj6uHlolV2ZGMjNQLUZiLXc/spellbot.png" alt="Screenshot1" />
+
 ## Downloads
-### OpenMeridian/103
 <table>
 <tr>
-  <td>Version</td>
-  <td>Published</td>
-</tr>
-<tr>
-  <td><a href="https://googledrive.com/host/0B-6rsj6uHlolanpvXzc2V3NxUms/SpellBot.zip">1.6.0.0</td>
-  <td>2015/01/21</td>
+<td>
+  <b>OpenMeridian/103</b>
+  <table>
+  <tr>
+    <td>Version</td>
+    <td>Published</td>
+  </tr>
+  <tr>
+    <td><a href="https://googledrive.com/host/0B-6rsj6uHlolanpvXzc2V3NxUms/SpellBot.zip">1.6.0.0</td>
+    <td>2015/01/21</td>
+  </tr>
+  </table>
+</td>
+<td>
+  <b>Meridian59/101</b>
+  <table>
+  <tr>
+    <td>Version</td>
+    <td>Published</td>
+  </tr>
+  <tr>
+    <td><a href="https://googledrive.com/host/0B-6rsj6uHlolanpvXzc2V3NxUms/SpellBot-VANILLA.zip">1.6.0.0</td>
+    <td>2015/01/21</td>
+  </tr>
+  </table>
+</td>
 </tr>
 </table>
 
-### Meridian59/101
-<table>
-<tr>
-  <td>Version</td>
-  <td>Published</td>
-</tr>
-<tr>
-  <td><a href="https://googledrive.com/host/0B-6rsj6uHlolanpvXzc2V3NxUms/SpellBot-VANILLA.zip">1.6.0.0</td>
-  <td>2015/01/21</td>
-</tr>
-</table>
-
-### Downloads (Mixed)
-<a href="https://googledrive.com/host/0B-6rsj6uHlolX0s3RWl0cDRneFk">All downloads</a>
+<a href="https://googledrive.com/host/0B-6rsj6uHlolX0s3RWl0cDRneFk">All downloads</a> 
 
 ## Configuration
 Adjust the file "configuration.xml" to your needs. There is a detailed explanation of all the values in it. Make sure to replace my default admin-entry "Sha'Krune".
@@ -39,9 +47,6 @@ If your server updates, 3 steps are required to make the bot work again:
  * Adjust the *resourceversion* value in configuration.xml. You find the new value of your server in your meridian.ini (*Download=*).
  * Adjust the *majorversion* and *minorversion* values in *configuration.xml*. You find these in your server's gameclient when started up, in Menu - About. For example "5001" is major="50" and minor="1" in xml.
  * Finally copy the possibly updated *rsc0000.rsb* from your client resource folder to the bot and and replace the one that you've set in configuration.xml (e.g. rsbfile="rsc0000-103.rsb")
-
-## Screenshot
-<img src="https://googledrive.com/host/0B-6rsj6uHlolV2ZGMjNQLUZiLXc/spellbot.png" alt="Screenshot1" />
 
 ## Changelog
 
