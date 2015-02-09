@@ -1,9 +1,10 @@
 ## Introduction
-The Ogre3D client is able to load high-quality 32-Bit room-textures (stored in PNG) instead of the legacy 256 color images (stored in BGF).
+The the 3D client is able to load high-quality 32-Bit room-textures (stored in PNG) instead of the legacy 256 color textures (stored in BGF).
 
 ## Rules
  * Name your PNG correctly (see output files of tool below)
- * Keep the aspect ratio and rotatation of the original BGF image
+ * Must keep the aspect ratio and rotatation of the original BGF image
+ * Use Power-Of-Two scaled widths and heights whenever possible
  * Put your PNG in the */resources/roomtextures* folder
 
 ## Tool: Texture Extracter
@@ -31,12 +32,12 @@ Size: 64x64<br>
 Ratio: 1:1<br>
 <img src="https://googledrive.com/host/0B-6rsj6uHlolV2ZGMjNQLUZiLXc/grd09575-0.png" alt="Screenshot1" />
 
-**Example replacement from source linked above (untouched)**<br>
+**Example replacement (untouched)**<br>
 Size: 3888x2592<br>
 Ratio: 1.5:1<br>
 <img src="https://googledrive.com/host/0B-6rsj6uHlolV2ZGMjNQLUZiLXc/examplereplace.jpg" alt="Screenshot2" />
 
-**Example replacement from link above (cutted, rotated, scaled)**<br>
+**Example replacement (cutted, rotated, scaled)**<br>
 Size:1024x1024<br>
 Ratio: 1:1<br>
 <img src="https://googledrive.com/host/0B-6rsj6uHlolV2ZGMjNQLUZiLXc/examplereplacement2.png" alt="Screenshot2" />
