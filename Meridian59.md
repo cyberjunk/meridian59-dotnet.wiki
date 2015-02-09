@@ -1,5 +1,5 @@
 ##Description
-<a href="https://github.com/cyberjunk/meridian59-dotnet/tree/master/Meridian59">This</a> core-library (Meridian59.dll) can be considered a .NET based framework for <a href="http://www.meridian59.com">Meridian 59</a> and <a href="http://openmeridian.org">OpenMeridian</a>. It's a C# port of the protocol-, client- and other parts of the official C codebase. It is linked by all the other applications to provide a shared and portable core.
+<a href="https://github.com/cyberjunk/meridian59-dotnet/tree/master/Meridian59">This</a> core-library (shipped as *Meridian59.dll*) can be considered a .NET based framework for <a href="http://www.meridian59.com">Meridian 59</a> and <a href="http://openmeridian.org">OpenMeridian</a>. It's a C# port of the protocol-, client- and other parts of the official C codebase. It is linked by all the other applications to provide a shared and portable core.
 
   * **Namespace Meridian59.Protocol**: <br> A network interface to connect and talk to a M59 server from a C# application. *ServerConnection* class has its own workthread and communicates with the server by exchanging GameMessages. Classes *MessageParser* and *MessageController* implement the parsing of GameMessage instances from raw TCP stream, while classes *CRCCreator* and *PIDecoder* implement the protocol protection. The class *MessageEnrichment*, which als has its own workthread, can be used in a pipe between your client app and the NetworkClient, to do message/model enrichment (resource-loading and other preprocessing steps).
 
@@ -21,32 +21,22 @@ This library was successfully tested with the following CLR:
  * <a href="https://en.wikipedia.org/wiki/Mono_%28software%29">Mono</a> (Linux)
  * <a href="http://xamarin.com/monoforandroid">MonoDroid</a> (Android)
 
-### Buildconfig & preprocessor symbols
+### Default preprocessor symbols on builds
 <table>
 <tr>
-  <td>BUILD/SYMBOLS</td>
-  <td>X86</td>
-  <td>X64</td>
-  <td>ANYCPU</td>
-  <td>WINCLR</td>
-  <td>DRAWING</td>
-  <td>CONCURRENT</td>
-  <td>VANILLA</td>
+  <td><b>BUILD/SYMBOLS</b></td>
+  <td><b>X86</b></td>
+  <td><b>X64</b></td>
+  <td><b>ANYCPU</b></td>
+  <td><b>WINCLR</b></td>
+  <td><b>DRAWING</b></td>
+  <td><b>CONCURRENT</b></td>
+  <td><b>VANILLA</b></td>
 </tr>
 <tr>
-  <td>X86</td>
+  <td><b>X86</b></td>
   <td>x</td>
   <td>-</td>
-  <td>-</td>
-  <td>x</td>
-  <td>x</td>
-  <td>x</td>
-  <td>-</td>
-</tr>
-<tr>
-  <td>X64</td>
-  <td>-</td>
-  <td>x</td>
   <td>-</td>
   <td>x</td>
   <td>x</td>
@@ -54,7 +44,17 @@ This library was successfully tested with the following CLR:
   <td>-</td>
 </tr>
 <tr>
-  <td>ANYCPU</td>
+  <td><b>X64</b></td>
+  <td>-</td>
+  <td>x</td>
+  <td>-</td>
+  <td>x</td>
+  <td>x</td>
+  <td>x</td>
+  <td>-</td>
+</tr>
+<tr>
+  <td><b>ANYCPU</b></td>
   <td>-</td>
   <td>-</td>
   <td>x</td>
