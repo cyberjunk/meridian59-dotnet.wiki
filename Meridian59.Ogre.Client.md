@@ -56,23 +56,16 @@ You need to have at least Microsoft .NET 4.0 installed. Win8/8.1 have a decent v
 This client builds upon an open-source engine stack which is hosted in another github <a href="https://github.com/cyberjunk/meridian59-engine">repository</a>.
 It is linked as a submodule in folder *Engine*.
 
-## Build
-See the build notes on the [https://code.google.com/p/meridian59-dotnet/ mainsite]. This project has an an additional "post-compile" command automatically running a xcopy to copy some proprietary engine dll files to the output folder (from the Engine external). If you want to run the compiled executable from its output directory, you also need to copy the BGF files to the repository, they are not included. Get these resources from latest download package above. Copy all grdXXXXX.bgf files to the [https://code.google.com/p/meridian59-dotnet/source/browse/#svn%2Ftrunk%2FResources%2FLegacy%2Froomtextures roomtextures] folder and all other BGF files to [https://code.google.com/p/meridian59-dotnet/source/browse/#svn%2Ftrunk%2FResources%2FLegacy%2Fobjects objects] folder in the SVN repository.
-
 ## Missing features (1.0.3.3)
 This is a list of features still missing, incomplete or at least not 100% working.
 
  * Water wading (slow down, wading sound)
- * Some parts/functions of the guild window are missing
- * Mini-Games (chess, ...)
- * Weather effects (sandstorm, ..)
+ * Mini-Games (chess)
+ * Some weather effects (sandstorm)
  * Proper sector lightning
  * Lights in general
- * Object height offset (feys and others - still buggy)
- * Texture changes from server on sectors/ceilings (just walls atm)
+ * Object bouncing, flickering, blinking
  * Texture scrolling speeds
- * Optimize movements (long story)
- * Blinking objects (detect invis etc.)
  * ...
 
 ## Issues / FAQ
@@ -85,7 +78,7 @@ This is a list of features still missing, incomplete or at least not 100% workin
   * If you crash the loading-bar end. Try to disable the new-sky in the Options.
   * If you have some heavy texture issues. Try disabling mipmaps in the Options.
 
-If you still experience issues, please send the detailed info of the crash to me. Include your file *Ogre.log* and *CEGUI.log* from the application directory. Also attach the errormessages from OgreClient in your windows <a href="http://en.wikipedia.org/wiki/Event_Viewer">application log</a>.
+If you still experience issues, please open an *issue* here in github with detailed info about the crash. Include your file *Ogre.log* and *CEGUI.log* from the application directory. Also attach the errormessages from OgreClient in your windows <a href="http://en.wikipedia.org/wiki/Event_Viewer">application log</a>.
 
 ## Camera / Mouse
 The game is switchable between 1. person and 3. person cameramode by zooming in and out (mouse-wheel). You can enable mouse-look by keeping the left (orbit around you) or right (turn with camera) mousebutton pressed. Press both to move forward and turn with camera. Click the left button to target something in the world or use it in the overlay UI as expected. Click the right button to perform the assigned action on the currently mouseover/highlighted object (this action is assignable in launcher options).
