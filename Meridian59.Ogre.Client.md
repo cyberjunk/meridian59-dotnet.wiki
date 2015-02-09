@@ -1,7 +1,7 @@
 # Meridian59.Ogre.Client
 
 ## Description
-This project contains a new 3D client for the MMORPG <a href="http://www.meridian59.com">Meridian 59</a>. The client currently still has alpha state - a lot of features are still missing. Except for a few 3D models (with particles) this client builds on the legacy (BGF, ROO, WAV) resources (which hopefully will change in the future). Make sure to check out the [https://code.google.com/p/meridian59-dotnet/wiki/Videos videos] to get further impressions.
+This project contains a new 3D client for the MMORPG <a href="http://www.meridian59.com">Meridian 59</a>. The client currently still has alpha state - a lot of features are still missing. Except for a few 3D models (with particles) this client builds on the legacy (BGF, ROO, WAV) resources (which hopefully will change in the future). Make sure to check out the <a href="https://github.com/cyberjunk/meridian59-dotnet/wiki/Videos">videos</a>.
 
 <img src="https://googledrive.com/host/0B-6rsj6uHlolV2ZGMjNQLUZiLXc/ogreclient_newscreen1.PNG" alt="Screenshot2" />
 
