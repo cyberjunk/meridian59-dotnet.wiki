@@ -25,9 +25,6 @@ This library was successfully tested with the following CLR:
 <table>
 <tr>
   <td><b>BUILD/SYMBOLS</b></td>
-  <td><b>X86</b></td>
-  <td><b>X64</b></td>
-  <td><b>ANYCPU</b></td>
   <td><b>WINCLR</b></td>
   <td><b>DRAWING</b></td>
   <td><b>CONCURRENT</b></td>
@@ -36,18 +33,12 @@ This library was successfully tested with the following CLR:
 <tr>
   <td><b>X86</b></td>
   <td>x</td>
-  <td>-</td>
-  <td>-</td>
-  <td>x</td>
   <td>x</td>
   <td>x</td>
   <td>-</td>
 </tr>
 <tr>
   <td><b>X64</b></td>
-  <td>-</td>
-  <td>x</td>
-  <td>-</td>
   <td>x</td>
   <td>x</td>
   <td>x</td>
@@ -55,9 +46,6 @@ This library was successfully tested with the following CLR:
 </tr>
 <tr>
   <td><b>ANYCPU</b></td>
-  <td>-</td>
-  <td>-</td>
-  <td>x</td>
   <td>-</td>
   <td>-</td>
   <td>(x)*</td>
