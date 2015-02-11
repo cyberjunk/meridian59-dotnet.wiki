@@ -1,7 +1,5 @@
 # Meridian59.Ogre.Client
 
-[![Analytics](https://ga-beacon.appspot.com/UA-42144650-1/meridian59-dotnet/Meridian59.Ogre.Client?pixel)](https://github.com/cyberjunk/meridian59-dotnet)
-
 ## Description
 A new 3D client for the classic MMORPG <a href="http://www.meridian59.com">Meridian 59</a> and <a href="http://openmeridian.org">OpenMeridian</a>. The client still has alpha state, but it has become almost fully playable by now. Except for a few 3D models (with particles) and some new roomtextures this client builds on the legacy (BGF, ROO, WAV) resources. Make sure to check out the <a href="https://github.com/cyberjunk/meridian59-dotnet/wiki/Videos">videos</a>.
 
@@ -235,3 +233,6 @@ The row of numeric keys (1-0) on the keyboard is assigned to ActionButtons 1-10 
 ## More Screenshots
 
 <img src="https://googledrive.com/host/0B-6rsj6uHlolV2ZGMjNQLUZiLXc/ogreclient_newscreen2.PNG" alt="Screenshot" />
+
+
+[![Analytics](https://ga-beacon.appspot.com/UA-42144650-1/meridian59-dotnet/Meridian59.Ogre.Client?pixel)](https://github.com/cyberjunk/meridian59-dotnet)
