@@ -1,6 +1,7 @@
   * **Version 1.0.3.4** (GIT)
-    + Improvements to the renderer: more FPS, correct texture changes
-    + Few new roomtextures provided by player Nathak
+    + Improvements to the renderer: more FPS on heavy scenes, more correct texture changes
+    + More new roomtextures provided by player Nathak
+    + Replaced incorrectly shipped VS2012 runtime dlls with VS2013
     + ...
 
   * **Version 1.0.3.3** (2015/01/21)
