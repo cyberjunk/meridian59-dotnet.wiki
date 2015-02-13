@@ -3,6 +3,8 @@
     + Improved room loading speed
     + More new roomtextures provided by player Nathak
     + Replaced incorrectly shipped VS2012 runtime dlls with VS2013
+    + Prevent adding the same item to a trade several times
+    + Correctly clear out own offerlist after rejected/or silently accepted trade-offer
     + Correctly hightlight mousover/target on half-transparent objects (like ghosts/spectral mummy)
     + ...
 
