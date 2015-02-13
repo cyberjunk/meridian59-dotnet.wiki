@@ -1,7 +1,9 @@
   * **Version 1.0.3.4** (GIT)
     + Improvements to the renderer: more FPS on heavy scenes, more correct texture changes
+    + Improved room loading speed
     + More new roomtextures provided by player Nathak
     + Replaced incorrectly shipped VS2012 runtime dlls with VS2013
+    + Correctly hightlight mousover/target on half-transparent objects (like ghosts/spectral mummy)
     + ...
 
   * **Version 1.0.3.3** (2015/01/21)
