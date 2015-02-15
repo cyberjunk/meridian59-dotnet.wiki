@@ -1,4 +1,7 @@
-  * **Version 1.0.3.4** (GIT)
+  * **Version 1.0.3.5** (GIT)
+    + ...
+
+  * **Version 1.0.3.4** (2015/02/15)
     + Improvements to the renderer: more FPS on heavy scenes, more correct texture changes
     + Improved room loading speed
     + More new roomtextures provided by player Nathak
@@ -6,7 +9,6 @@
     + Prevent adding the same item to a trade several times
     + Correctly clear out own offerlist after rejected/or silently accepted trade-offer
     + Correctly hightlight mousover/target on half-transparent objects (like ghosts/spectral mummy)
-    + ...
 
   * **Version 1.0.3.3** (2015/01/21)
     + Switched particles engine from ParticleFX to ParticleUniverse
