@@ -65,17 +65,8 @@ See <a href="https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre
 This client builds upon an open-source engine stack which is hosted in another github <a href="https://github.com/cyberjunk/meridian59-engine">repository</a>.
 It is linked as a submodule in folder *Engine*.
 
-## Missing features (1.0.3.3)
-This is a list of features still missing, incomplete or at least not 100% working.
-
- * Water wading (slow down, wading sound)
- * Mini-Games (chess)
- * Some weather effects (sandstorm)
- * Proper sector lightning
- * Lights in general
- * Object bouncing, flickering, blinking
- * Texture scrolling speeds
- * ...
+## Missing features and bugs
+See <a href="https://github.com/cyberjunk/meridian59-dotnet/issues">issues</a> for a list of missing features and known bugs.
 
 ## Issues / FAQ
   * If the game crashes at startup, it may tell you itself you are missing the _.NET Framework 4_ (or later) dependency.
