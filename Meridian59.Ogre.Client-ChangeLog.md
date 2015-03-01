@@ -1,4 +1,6 @@
   * **Version 1.0.3.5** (GIT)
+    + Updated resources to Update 19 on 103
+    + Basic support for temp safety and grouping toggle (on 103, only through chatcommands right now)
     + ...
 
   * **Version 1.0.3.4** (2015/02/15)
