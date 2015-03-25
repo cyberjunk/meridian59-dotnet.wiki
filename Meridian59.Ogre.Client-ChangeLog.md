@@ -3,6 +3,7 @@
     + Basic support for temp safety and grouping toggle (on 103, only through chatcommands right now)
     + More new roomtextures
     + Fix some walls marked as not to show up on minimap still showing up
+    + Improved sector movements
     + ...
 
   * **Version 1.0.3.4** (2015/02/15)
