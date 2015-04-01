@@ -8,7 +8,7 @@ When the solution is loaded-up, the first thing you need to do is to compile the
 
 # Links and downloads
 
-[Microsoft Visual Studio 2012 Ultimate (30-day trial)](https://microsoft.com/en-us/download/confirmation.aspx?id=30678)
+[Microsoft Visual Studio 2012 Ultimate (30-day trial)](https://microsoft.com/en-us/download/details.aspx?id=30678)
 
 [Microsoft Visual Studio 2012 Express (Free)](https://microsoft.com/en-us/download/details.aspx?id=34673)
 
