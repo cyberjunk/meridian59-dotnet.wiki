@@ -4,12 +4,12 @@ To compile this project I've used a Microsoft Visual Studio (C#) 2012 in Ultimat
 
 # Compiling the source code
 
-When the solution is loaded-up, the first thing you need to do is to compile the **Meridian 59 Library**. On your right you will find the folder-like thing called **Meridian59**. Right click on it and choose **Build**. The Library should be compiled now. The exactly thing you need, is to verify if there any errors on compiling. If their persist, check your **Build Config** and if it setted to **Any CPU**, change it to **x86** or **x64** dependecates on machine you running on. Repeat this action with all of the folders you see on your right. If you won't do that, you can use another way. Just press right click on the home project folder you'll see on your right and choose **Build All**. The compilation is now finished.
+When the solution is loaded-up, on your left you will find the folder-like thing called **Meridian59** (solution tree). Right click on it and choose **Build All**. Everything should be compiled now. The exactly thing you need, is to verify if there any errors on compiling. If their persist, check your **Build Config** and if it setted to **Any CPU**, change it to **x86** or **x64** dependecates on machine you running on. The compilation is now finished.
 
 # Links and downloads
 
 [Microsoft Visual Studio 2012 Ultimate (30-day trial)](https://microsoft.com/en-us/download/details.aspx?id=30678)
-
 [Microsoft Visual Studio 2012 Express (Free)](https://microsoft.com/en-us/download/details.aspx?id=34673)
 
-_All rights on source code going to Sha'Krune and to NDS team for publishing source code of game._
+_All rights on source code goes to Sha'Krune._
+_All rights on protocol and libraries goes to NDS._
