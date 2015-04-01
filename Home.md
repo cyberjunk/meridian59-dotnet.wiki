@@ -1,4 +1,12 @@
+# Developers
+
+A full list of the development team.
+
+* Sha'Krune
+
 # News
+
+The latest news would be posted here.
 
 ### 01 April 2015
 Added compiling instruction. Fixed some faults on Home page of Wiki.
