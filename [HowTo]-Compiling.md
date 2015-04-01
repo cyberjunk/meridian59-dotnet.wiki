@@ -11,9 +11,7 @@ When the solution is loaded-up, on your left you will find the folder-like thing
 [Microsoft Visual Studio 2012 Ultimate (30-day trial)](https://microsoft.com/en-us/download/details.aspx?id=30678)
 
 [Microsoft Visual Studio 2012 Express (Free)](https://microsoft.com/en-us/download/details.aspx?id=34673)
-_ _
-_ _
-_ _
+
 _All rights on source code goes to Sha'Krune._
 
 _All rights on protocol and libraries goes to NDS._
