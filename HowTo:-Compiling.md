@@ -12,4 +12,4 @@ When the solution is loaded-up, the first thing you need to do is to compile the
 
 [Microsoft Visual Studio 2012 Express (Free)](https://microsoft.com/en-us/download/details.aspx?id=34673)
 
-_Wroten by Purixi in 2015 year. All rights on source code going to Sha'Krune and Meridian 59 team for publishing source code of game._
+_All rights on source code going to Sha'Krune and Meridian 59 team for publishing source code of game._
