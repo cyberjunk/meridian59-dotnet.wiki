@@ -1,3 +1,5 @@
+Welcome to Meridian 59 .NET wiki. You can find any interesting information about M59-Project right there.
+
 # Developers
 
 A full list of the development team.
