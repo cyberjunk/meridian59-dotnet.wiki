@@ -1,5 +1,5 @@
   * **Version 1.0.3.5** (GIT)
-    + Updated resources to Update 20 on 103
+    + Updated resources to Update 20 on 103 (includes the major room cleanup)
     + Basic support for temp safety and grouping toggle (on 103, only through chatcommands right now)
     + More new roomtextures
     + Fix some walls marked as not to show up on minimap still showing up
