@@ -1,11 +1,12 @@
   * **Version 1.0.3.5** (GIT)
-    + Updated resources to Update 19 on 103
+    + Updated resources to Update 20 on 103
     + Basic support for temp safety and grouping toggle (on 103, only through chatcommands right now)
     + More new roomtextures
     + Fix some walls marked as not to show up on minimap still showing up
     + Improved sector movements
     + Fixed some ceilings not shown in case floor had no texture
     + Added option to invert mouse y axis on mouse-aim
+    + Added LoadingBar progress for preloading legacy resources and rommtextures (not hangs anymore)
     + ...
 
   * **Version 1.0.3.4** (2015/02/15)
