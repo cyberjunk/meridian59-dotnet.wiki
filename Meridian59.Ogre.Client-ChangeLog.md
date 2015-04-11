@@ -5,6 +5,7 @@
     + Fix some walls marked as not to show up on minimap still showing up
     + Improved sector movements
     + Fixed some ceilings not shown in case floor had no texture
+    + Added option to invert mouse y axis on mouse-aim
     + ...
 
   * **Version 1.0.3.4** (2015/02/15)
