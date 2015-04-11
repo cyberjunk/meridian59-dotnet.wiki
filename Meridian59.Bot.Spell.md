@@ -51,7 +51,7 @@ If your server updates, 3 steps are required to make the bot work again:
 ## Changelog
 
 **1.7.0.0 (GIT)**
- * Changed configfile. New first sections 'resources' and 'connections' are equal to OgreClient config. You can copy&paste your 'bot' tag. 
+ * Changed configfile. New first sections 'resources' and 'connections' are equal to OgreClient config. You can copy&paste content of your 'bot' tag. 
  * Allows adding 'ignore' entries to a connectionprofile in configuration.xml
  * Fixed an issue handling a gamemssage twice (duplicated chat)
 
