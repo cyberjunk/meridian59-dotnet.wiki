@@ -1,13 +1,14 @@
   * **Version 1.0.3.5** (GIT)
-    + Updated resources to Update 20 on 103 (includes the major room cleanup)
-    + Basic support for temp safety and grouping toggle (on 103, only through chatcommands right now)
+    + 103 Only: Updated resources to Update 20 (includes a major room cleanup)
+    + 103 Only: Basic support for temp safety and grouping toggle (only by chatcommands right now)
+    + 103 only: Allow persistently sorting inventory items by drag & drop
     + More new roomtextures
     + Fix some walls marked as not to show up on minimap still showing up
     + Improved sector movements
     + Fixed some ceilings not shown in case floor had no texture
     + Added option to invert mouse y axis on mouse-aim
-    + Added LoadingBar progress for preloading legacy resources and roomtextures
-    + Make actionbuttons assigned with inventory items persistent across serversaves/restarts in case the name of the item is not unique enough (e.g. disciple robes)
+    + Added LoadingBar progress for preloading legacy resources and roomtextures (no more freeze)
+    + Make actionbuttons assignments with inventory items persistent across serversaves/restarts in case the name of the item is not unique enough (e.g. disciple robes)
     + ...
 
   * **Version 1.0.3.4** (2015/02/15)
