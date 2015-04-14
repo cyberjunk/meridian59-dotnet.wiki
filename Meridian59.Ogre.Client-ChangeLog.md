@@ -7,6 +7,7 @@
     + Fixed some ceilings not shown in case floor had no texture
     + Added option to invert mouse y axis on mouse-aim
     + Added LoadingBar progress for preloading legacy resources and roomtextures
+    + Make actionbuttons assigned with inventory items persistent across serversaves/restarts in case the name of the item is not unique enough (e.g. disciple robes)
     + ...
 
   * **Version 1.0.3.4** (2015/02/15)
