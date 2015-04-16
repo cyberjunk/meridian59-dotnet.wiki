@@ -2,6 +2,8 @@
     + 103 Only: Updated resources to Update 20 (includes a major room cleanup)
     + 103 Only: Basic support for temp safety and grouping toggle (only by chatcommands right now)
     + 103 only: Allow persistently sorting inventory items by drag & drop
+    + Improved room renderspeed
+    + Improved decoration (grass) creation (also supports sloped floors)
     + More new roomtextures
     + Fix some walls marked as not to show up on minimap still showing up
     + Improved sector movements
