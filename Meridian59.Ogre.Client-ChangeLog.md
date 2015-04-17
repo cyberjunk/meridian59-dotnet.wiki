@@ -1,18 +1,20 @@
   * **Version 1.0.3.5** (GIT)
-    + 103 Only: Updated resources to Update 20 (includes a major room cleanup)
-    + 103 Only: Basic support for temp safety and grouping toggle (only by chatcommands right now)
-    + 103 only: Allow persistently sorting inventory items by drag & drop
-    + Improved room renderspeed (more FPS!)
-    + Improved decoration (grass) creation speed (also supports sloped floors now)
-    + More new roomtextures
-    + Fix some walls marked as not to show up on minimap still showing up
-    + Improved sector movements
-    + Increased the maximum simultaneously rendered point lights from 36 to 48
-    + Fixed some ceilings not shown in case floor had no texture
-    + Added option to invert mouse y axis on mouse-aim
-    + Added LoadingBar progress for preloading legacy resources and roomtextures (no more freeze)
-    + Make actionbuttons assignments with inventory items persistent across serversaves/restarts in case the name of the item is not unique enough (e.g. disciple robes)
-    + Fix vsync, disable-3d-models and disable-new-roomtextures options not correctly read at startup
+    + 103: Updated resources to Update 20 (includes a major room cleanup)
+    + 103: Basic support for temp safety and grouping toggle (only by chatcommands right now)
+    + 103: Allow persistently sorting inventory items by drag & drop
+    + 103: Added connectionprofile for german server 112 (103 variant of the game)
+    + 101: Added connectionprofile for german server 115 (101 variant of the game)
+    + Both: Improved room renderspeed (more FPS!)
+    + Both: Improved decoration (grass) creation speed (also supports sloped floors now)
+    + Both: More new roomtextures
+    + Both: Fix some walls marked as not to show up on minimap still showing up
+    + Both: Improved sector movements
+    + Both: Increased the maximum simultaneously rendered point lights from 36 to 48
+    + Both: Fixed some ceilings not shown in case floor had no texture
+    + Both: Added option to invert mouse y axis on mouse-aim
+    + Both: Added LoadingBar progress for preloading legacy resources and roomtextures (no more freeze)
+    + Both: Make actionbuttons assignments with inventory items persistent across serversaves/restarts in case the name of the item is not unique enough (e.g. disciple robes)
+    + Both: Fix vsync, disable-3d-models and disable-new-roomtextures options not correctly read at startup
     + ...
 
   * **Version 1.0.3.4** (2015/02/15)
