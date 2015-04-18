@@ -1,7 +1,8 @@
   * **Version 1.0.3.5** (GIT)
-    + 103: Updated resources to Update 20 (includes a major room cleanup)
-    + 103: Basic support for temp safety and grouping toggle (only by chatcommands right now)
+    + (103: Updated resources to Update 20 (includes a major room cleanup))
+    + 103: Basic support for temp safety and grouping toggle (by chatcommands "tempsafe" and "grouping")
     + 103: Allow persistently sorting inventory items by drag & drop
+    + (103: Supports IPv6 connections)
     + 103: Added connectionprofile for german server 112 (103 variant of the game)
     + 101: Added connectionprofile for german server 115 (101 variant of the game)
     + Both: Improved room renderspeed (more FPS!)
