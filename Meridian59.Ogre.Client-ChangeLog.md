@@ -15,7 +15,7 @@
     + Both: Added option to invert mouse y axis on mouse-aim
     + Both: Added LoadingBar progress for preloading legacy resources and roomtextures (no more freeze)
     + Both: Make actionbuttons assignments with inventory items persistent across serversaves/restarts in case the name of the item is not unique enough (e.g. disciple robes)
-    + Both: Fix vsync, disable-3d-models and disable-new-roomtextures options not correctly read at startup
+    + Both: Fix vsync, disable-3d-models and disable-new-roomtextures options not correctly saved
     + ...
 
   * **Version 1.0.3.4** (2015/02/15)
