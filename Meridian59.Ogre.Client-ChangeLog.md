@@ -1,7 +1,7 @@
   * **Version 1.0.3.6** (GIT)
     + ...
 
-  * **Version 1.0.3.5** (2015/04/2?)
+  * **Version 1.0.3.5** (2015/04/21)
     + 103: Updated resources to Update 21 (1.0.11.0)
     + 103: Major rooms cleanup. Rooms perform better and might look better in 3. person.
     + 103: Basic support for temp safety and grouping toggle (by chatcommands "tempsafe" and "grouping")
