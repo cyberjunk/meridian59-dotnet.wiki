@@ -2,5 +2,8 @@ Welcome to Meridian 59 .NET wiki.
 
 # News
 
+### 22 April 2015
+OgreClient 1.0.3.5 has been released! Visit the [wiki](https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre.Client) for downloads.
+
 ### 09 Feburary 2015
 The project is now hosted on GitHub! Most of the [old wiki](https://code.google.com/p/meridian59-dotnet/w/list) has been transfered from the [old Google Code repository](https://code.google.com/p/meridian59-dotnet/).
