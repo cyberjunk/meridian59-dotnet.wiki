@@ -1,10 +1,14 @@
-  * **Version 1.0.3.5** (GIT)
-    + (103: Updated resources to Update 20 (includes a major room cleanup))
+  * **Version 1.0.3.6** (GIT)
+    + ...
+
+  * **Version 1.0.3.5** (2015/04/2?)
+    + 103: Updated resources to Update 21 (1.0.11.0)
+    + 103: Major rooms cleanup. Rooms perform better and might look better in 3. person.
     + 103: Basic support for temp safety and grouping toggle (by chatcommands "tempsafe" and "grouping")
     + 103: Allow persistently sorting inventory items by drag & drop
-    + (103: Supports IPv6 connections)
     + 103: Added connectionprofile for german server 112 (103 variant of the game)
     + 101: Added connectionprofile for german server 115 (101 variant of the game)
+    + Both: Supports IPv6 connections (Note: No server supports this so far, work in progress)
     + Both: Improved room renderspeed (more FPS!)
     + Both: Improved decoration (grass) creation speed (also supports sloped floors now)
     + Both: More new roomtextures
@@ -16,7 +20,6 @@
     + Both: Added LoadingBar progress for preloading legacy resources and roomtextures (no more freeze)
     + Both: Make actionbuttons assignments with inventory items persistent across serversaves/restarts in case the name of the item is not unique enough (e.g. disciple robes)
     + Both: Fix vsync, disable-3d-models and disable-new-roomtextures options not correctly saved
-    + ...
 
   * **Version 1.0.3.4** (2015/02/15)
     + Improvements to the renderer: more FPS on heavy scenes, more correct texture changes
