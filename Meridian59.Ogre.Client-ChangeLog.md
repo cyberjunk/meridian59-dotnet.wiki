@@ -1,4 +1,5 @@
   * **Version 1.0.3.6** (GIT)
+    + 103: Fix crash when dropping inventoryitem on empty inventory slot
     + ...
 
   * **Version 1.0.3.5** (2015/04/21)
