@@ -1,6 +1,9 @@
 Welcome to Meridian 59 .NET wiki.
 
 # News
+### 26 April 2015
+Polished, cleaned up and checked in an old utility to view ROO files in 3D - RooViewer!
+See [wiki](https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.RooViewer).
 
 ### 22 April 2015
 OgreClient 1.0.3.5 has been released! Visit the [wiki](https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre.Client) for downloads.
