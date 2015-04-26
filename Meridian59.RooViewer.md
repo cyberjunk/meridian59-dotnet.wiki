@@ -1,7 +1,7 @@
 ## Description
 RooViewer is a small tool designed to view contents of a ROO file.
 
-<img src="https://googledrive.com/host/0B-6rsj6uHlolb1lQTG9ETUIyZ0E/bgfeditor1.png" alt="Screenshot" />
+<img src="https://googledrive.com/host/0B-6rsj6uHlolb1lQTG9ETUIyZ0E/rooviewer.png" alt="Screenshot" />
 
 ## Details
 Offers the following features:
