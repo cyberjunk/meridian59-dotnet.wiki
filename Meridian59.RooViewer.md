@@ -1,15 +1,7 @@
 ## Description
-RooViewer is a small tool designed to view contents of a ROO file.
+RooViewer is a small tool designed to view contents of a ROO file in 2D (much like the original editor).
 
 <img src="https://googledrive.com/host/0B-6rsj6uHlolb1lQTG9ETUIyZ0E/rooviewer.png" alt="Screenshot" />
-
-## Details
-Offers the following features:
-
-  * ...
-  * ...
-
-*Note*: You need a proprietary compression library file "crush32.dll" to handle old encrypted ROO files.
 
 ## Download
 <table>
