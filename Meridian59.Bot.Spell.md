@@ -53,7 +53,7 @@ If your server updates, 3 steps are required to make the bot work again:
  * ...
 
 **1.7.0.0**
- * WARNING: Changed configfile. New first sections 'resources' and 'connections' are equal to OgreClient config. You can copy&paste content of your old 'bot' tag, but you can not just use your old configuration.xml
+ * WARNING: Changed configfile. New first sections 'resources' and 'connections' are equal to OgreClient config. You can copy&paste content of your old 'bot' tag, but you can not just continue to use your old bot configuration.xml
  * Allows adding 'ignore' entries to a connectionprofile in configuration.xml, this will ignore chat from the player.
  * Fixed an issue handling a gamemssage twice (duplicated chat)
  * Changed directory structure a bit (.rsb files to go new shared folder 'resources/strings'). You can add more resources like rooms in these folders, they will be recognized by the bot (but not yet used for anything).
