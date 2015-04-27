@@ -42,11 +42,11 @@ It will connect to a M59 server and automatically perform tasks such as casting 
 ## Configuration
 Adjust the file "configuration.xml" to your needs. There is a detailed explanation of all the values in it. Make sure to replace my default admin-entry "Sha'Krune".
 
-## Adjusting for server-updates
+## Adjusting for server-updates / Connecting to other servers
 If your server updates, 3 steps are required to make the bot work again:
  * Adjust the *resourceversion* value in configuration.xml. You find the new value of your server in your meridian.ini (*Download=*).
  * Adjust the *majorversion* and *minorversion* values in *configuration.xml*. You find these in your server's gameclient when started up, in Menu - About. For example "5001" is major="50" and minor="1" in xml.
- * Finally copy the possibly updated *rsc0000.rsb* from your client resource folder to the bot and and replace the one that you've set in configuration.xml (e.g. rsbfile="rsc0000-103.rsb")
+ * Finally copy the possibly updated *rsc0000.rsb* from your client resource folder to the bot 'resource/strings' and update the existing one there.
 
 ## Changelog
 **1.8.0.0 (GIT)**
