@@ -1,6 +1,10 @@
 Welcome to Meridian 59 .NET wiki.
 
 # News
+
+### 27 April 2015
+A new [SpellBot](https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Bot.Spell) has been released. This version unifies the configuration files partially with the OgreClient configuration.xml, so make sure to read the ChangeLog and XML comments carefully, your old configuration.xml is not compatible.
+
 ### 26 April 2015
 Polished, cleaned up and checked in an old utility to view ROO files in 3D - RooViewer!
 See [wiki](https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.RooViewer).
