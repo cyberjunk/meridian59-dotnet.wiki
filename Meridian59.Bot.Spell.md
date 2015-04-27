@@ -46,7 +46,7 @@ Adjust the file "configuration.xml" to your needs. There is a detailed explanati
 If your server updates, 3 steps are required to make the bot work again:
  * Adjust the *resourceversion* value in configuration.xml. You find the new value of your server in your meridian.ini (*Download=*).
  * Adjust the *majorversion* and *minorversion* values in *configuration.xml*. You find these in your server's gameclient when started up, in Menu - About. For example "5001" is major="50" and minor="1" in xml.
- * Finally copy the possibly updated *rsc0000.rsb* from your client resource folder to the bot 'resource/strings' and update the existing one there.
+ * Finally copy the possibly updated *rsc0000.rsb* from your client resource folder to the bot 'resources/strings' folder and rename accordingly to update the existing one there.
 
 ## Changelog
 **1.8.0.0 (GIT)**
