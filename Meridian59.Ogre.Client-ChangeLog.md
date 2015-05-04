@@ -1,5 +1,6 @@
   * **Version 1.0.3.6** (GIT)
     + 103: Fix crash when dropping inventoryitem on empty inventory slot
+    + Both: Added new chatcommand "deposit" to deposit money into the bank (you can also just offer the shills)
     + ...
 
   * **Version 1.0.3.5** (2015/04/21)
