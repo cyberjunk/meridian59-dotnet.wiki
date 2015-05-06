@@ -1,6 +1,6 @@
   * **Version 1.0.3.6** (GIT)
     + 103: Fix crash when dropping inventoryitem on empty inventory slot
-    + Both: Show arrow/triangle instead of dot for own player on minimap
+    + Both: Minimap tweakings
     + Both: Added new chatcommand "deposit" to deposit money into the bank (you can also just offer the shills)
     + ...
 
