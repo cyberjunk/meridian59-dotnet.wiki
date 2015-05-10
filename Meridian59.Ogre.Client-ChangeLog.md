@@ -4,6 +4,7 @@
     + Both: Added new chatcommand "deposit" to deposit money into the bank (you can also just offer the shills)
     + Both: Removed the old launcher. Login and Options are now embedded in the gamewindow. this allows reassigning keybindings and switching most render options at runtime.
     + Both: Fixed an error in the UI incorrectly autoscaling with changed resolutions.
+    + Both: Set the input cursor to the end of the text when 'scrolling' through the last sent chat messages.
     + ...
 
   * **Version 1.0.3.5** (2015/04/21)
