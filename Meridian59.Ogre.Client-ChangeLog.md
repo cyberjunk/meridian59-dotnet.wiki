@@ -6,6 +6,7 @@
     + Both: Removed the old launcher. Login and Options are now embedded in the gamewindow. this allows reassigning keybindings and switching most render options at runtime.
     + Both: Fixed an error in the UI incorrectly autoscaling elements such as mouse cursor with changed resolutions.
     + Both: Set the input cursor to the end of the text when 'scrolling' through the last sent chat messages.
+    + Both: Fix texture bug on some walls
     + ...
 
   * **Version 1.0.3.5** (2015/04/21)
