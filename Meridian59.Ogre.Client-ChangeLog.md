@@ -2,9 +2,8 @@
     + 103: Fix crash when dropping inventoryitem on empty inventory slot
     + Both: Minimap tweakings
     + Both: Added new chatcommand "deposit" to deposit money into the bank (you can also just offer the shills)
-    + Removed the old launcher. Login and Options are now embedded in the gamewindow.
-    + Allows reassigning keybindings and switching most render options at runtime.
-    + Fixed an error in the UI incorrectly autoscaling with changed resolutions.
+    + Both: Removed the old launcher. Login and Options are now embedded in the gamewindow. this allows reassigning keybindings and switching most render options at runtime.
+    + Both: Fixed an error in the UI incorrectly autoscaling with changed resolutions.
     + ...
 
   * **Version 1.0.3.5** (2015/04/21)
