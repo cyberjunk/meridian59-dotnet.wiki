@@ -1,6 +1,7 @@
   * **Version 1.0.3.6** (GIT)
     + 103: Fix crash when dropping inventoryitem on empty inventory slot
     + 103: Supports floating point ROO format v14 (most 'cracks' in room geometry are gone)
+    + 103: Better support for different minimap dots (NPC/Survival Arena bosses/..)
     + Both: Minimap tweakings
     + Both: Added new chatcommand "deposit" to deposit money into the bank (you can also just offer the shills)
     + Both: Removed the old launcher. Login and Options are now embedded in the gamewindow. this allows reassigning keybindings and switching most render options at runtime.
