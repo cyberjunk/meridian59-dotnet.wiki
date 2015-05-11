@@ -4,8 +4,9 @@
     + 103: Better support for different minimap dots (NPC/Survival Arena bosses/..)
     + Both: Minimap tweakings
     + Both: Added new chatcommand "deposit" to deposit money into the bank (you can also just offer the shills)
-    + Both: Removed the old launcher. Login and Options are now embedded in the gamewindow. this allows reassigning keybindings and switching most render options at runtime.
-    + Both: Fixed an error in the UI incorrectly autoscaling elements such as mouse cursor with changed resolutions.
+    + Both: Removed the old launcher. Login screen and Options are now embedded in the gamewindow.
+    + Both: Reassigning keybindings and switching most render options can be done at playtime.
+    + Both: Fixed an error in the UI incorrectly upscaling some elements (such as the mouse cursor).
     + Both: Set the input cursor to the end of the text when 'scrolling' through the last sent chat messages.
     + Both: Fix incorrect texture align on some walls which have adjacent sloped sectors.
     + ...
