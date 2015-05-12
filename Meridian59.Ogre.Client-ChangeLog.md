@@ -10,6 +10,7 @@
     + Both: Set the input cursor to the end of the text when 'scrolling' through the last sent chat messages.
     + Both: Fix incorrect texture align on some walls which have adjacent sloped sectors.
     + Both: Weapon/shield overlay in first person camera mode are now upscaled with window resolution
+    + Both: Basic 'water' effect
     + ...
 
   * **Version 1.0.3.5** (2015/04/21)
