@@ -3,7 +3,7 @@
     + 103: Supports floating point ROO format v14 (no more 'cracks' in room geometry)
     + 103: Better support for different minimap dots (NPC/Survival Arena bosses/..)
     + Both: Minimap tweakings (Arrow for player/higher update rate/..)
-    + Both: Added new chatcommand "deposit" to deposit money into the bank (you can also just offer the shills)
+    + Both: Added new chatcommand "deposit" to deposit money into the bank (deposit by offer still works)
     + Both: Removed the old launcher. Login screen and Options are now embedded in the gamewindow.
     + Both: Reassigning keybindings and switching most render options can be done at playtime.
     + Both: Fixed an error in the UI incorrectly upscaling some elements (such as the mouse cursor).
