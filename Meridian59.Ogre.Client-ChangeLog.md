@@ -12,6 +12,7 @@
     + Both: Weapon/shield overlay in first person camera mode are now upscaled with window resolution
     + Both: Basic 'water' effect
     + Both: Attacking without target (closest enemy) now possible
+    + Both: Spell list improved. Pressing key jumps to first item, arrow up/down work. Return key with selected spell casts it.
     + ...
 
   * **Version 1.0.3.5** (2015/04/21)
