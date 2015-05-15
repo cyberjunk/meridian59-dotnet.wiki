@@ -13,6 +13,7 @@
     + Both: Basic 'water' effect
     + Both: Attacking without target (closest enemy) now possible
     + Both: Spell list improved. Pressing key jumps to first item, arrow up/down work. Return key with selected spell casts it.
+    + Both: Fixed a bug with the Splash Notification area preventing other windows from being moved correctly
     + ...
 
   * **Version 1.0.3.5** (2015/04/21)
