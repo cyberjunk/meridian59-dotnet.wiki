@@ -15,6 +15,7 @@
     + Both: Spell list improved. Pressing key jumps to first item, arrow up/down work.
     + Both: Fixed a bug with the Splash Notification area preventing other windows from being moved correctly
     + Both: Fix sound playback issues - fade with distance, correct positioning on 3D soundsystem playback.
+    + Both: Fix avatar attached light initially not visible in 1. person mode after login or roomchange (glow-weapon, torch)
     + ...
 
   * **Version 1.0.3.5** (2015/04/21)
