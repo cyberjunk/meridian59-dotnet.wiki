@@ -10,13 +10,14 @@
     + Both: Set the input cursor to the end of the text when 'scrolling' through the last sent chat messages.
     + Both: Fix incorrect texture align on some walls which have adjacent sloped sectors.
     + Both: Weapon/shield overlay in first person camera mode are now upscaled with window resolution
-    + Both: Basic 'water' effect
+    + Both: Simple 'water' effect for floor water-textures
     + Both: Attacking without target (closest enemy) now possible
     + Both: Spell list improved. Pressing key jumps to first item, arrow up/down work.
     + Both: Fixed a bug with the Splash Notification area preventing other windows from being moved correctly
     + Both: Fix sound playback issues - fade with distance, correct positioning on 3D soundsystem playback.
     + Both: Fix avatar attached light initially not visible in 1. person mode after login or roomchange (glow-weapon, torch)
     + Both: Remembers and auto reselects the last played character/accountslot.
+    + Both: More new room textures
     + ...
 
   * **Version 1.0.3.5** (2015/04/21)
