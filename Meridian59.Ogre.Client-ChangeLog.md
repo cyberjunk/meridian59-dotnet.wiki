@@ -18,6 +18,7 @@
     + Both: Fix avatar attached light initially not visible in 1. person mode after login or roomchange (glow-weapon, torch)
     + Both: Remembers and auto reselects the last played character/accountslot.
     + Both: More new room textures
+    + Both: Supports alias commands (used for banners etc.)
     + ...
 
   * **Version 1.0.3.5** (2015/04/21)
