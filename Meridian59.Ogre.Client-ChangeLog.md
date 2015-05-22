@@ -19,6 +19,7 @@
     + Both: Remembers and auto reselects the last played character/accountslot.
     + Both: More new room textures
     + Both: Supports alias commands (used for banners etc.)
+    + Both: Improved preloading speed of legacy resources if enabled (multithreaded)
     + ...
 
   * **Version 1.0.3.5** (2015/04/21)
