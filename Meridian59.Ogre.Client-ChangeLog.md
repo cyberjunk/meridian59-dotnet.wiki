@@ -20,6 +20,7 @@
     + Both: More new room textures
     + Both: Supports alias commands (used for banners etc.)
     + Both: Improved preloading speed of legacy resources if enabled (multithreaded)
+    + Both: UI layout changes are saved for next session
     + ...
 
   * **Version 1.0.3.5** (2015/04/21)
