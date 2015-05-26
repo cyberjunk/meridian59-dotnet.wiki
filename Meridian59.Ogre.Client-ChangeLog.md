@@ -1,6 +1,7 @@
   * **Version 1.0.3.6** (GIT)
+    + 103: Compatible with Update 22
     + 103: Fix crash when dropping inventoryitem on empty inventory slot
-    + 103: Supports floating point ROO format v14 (no more 'cracks' in room geometry)
+    + 103: Supports floating point ROO format v14 (less 'cracks' in room geometry)
     + 103: Better support for different minimap dots (NPC/Survival Arena bosses/..)
     + Both: Minimap tweakings (Arrow for player/higher update rate/..)
     + Both: Added new chatcommand "deposit" to deposit money into the bank
@@ -22,7 +23,8 @@
     + Both: Improved preloading speed of legacy resources if enabled (multithreaded)
     + Both: UI layout changes are saved for next session
     + Both: Switched shaders from CG to HLSL
-    + ...
+    + Both: Required .NET 4.5.1 and is NOT compatible with Windows XP anymore
+    + Both: Lots of other small changes
 
   * **Version 1.0.3.5** (2015/04/21)
     + 103: Updated resources to Update 21 (1.0.11.0)
