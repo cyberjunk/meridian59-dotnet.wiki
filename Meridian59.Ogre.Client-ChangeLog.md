@@ -23,7 +23,7 @@
     + Both: Improved preloading speed of legacy resources if enabled (multithreaded)
     + Both: UI layout changes are saved for next session
     + Both: Switched shaders from CG to HLSL
-    + Both: Required .NET 4.5.1 and is NOT compatible with Windows XP anymore
+    + Both: Requires .NET 4.5.1 and is NOT compatible with Windows XP anymore
     + Both: Lots of other small changes
 
   * **Version 1.0.3.5** (2015/04/21)
