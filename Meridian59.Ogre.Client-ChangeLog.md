@@ -1,4 +1,7 @@
-  * **Version 1.0.3.6** (GIT)
+  * **Version 1.0.3.7** (GIT)
+    + ...
+
+  * **Version 1.0.3.6** (2015/05/27)
     + 103: Compatible with Update 22
     + 103: Fix crash when dropping inventoryitem on empty inventory slot
     + 103: Supports floating point ROO format v14 (less 'cracks' in room geometry)
