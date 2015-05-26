@@ -13,7 +13,7 @@ A new 3D client for the classic MMORPG <a href="http://www.meridian59.com">Merid
   * A moderate powerful GPU (Radeon HD / Geforce 8 / Intel HD)
 
 ### Software
-You need to have at least Microsoft .NET 4.0 installed, Versions 1.0.3.6+ require .NET 4.5.1. Win8/8.1 have a decent version out of box installed. Windows 7 and Vista users may need to update their system to the latest version and for Windows XP <a href="http://www.microsoft.com/en-us/download/details.aspx?id=24872">this</a> is the last available one.
+You need to have at least Microsoft .NET 4.5.1 installed. Win8/8.1 have a decent version out of box installed. Windows 7 and Vista users may need to update their system to the latest version and for Windows XP <a href="http://www.microsoft.com/en-us/download/details.aspx?id=24872">this</a> is the last available one.
 
 ## Downloads
 <table>
