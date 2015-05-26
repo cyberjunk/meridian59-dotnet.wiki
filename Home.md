@@ -2,6 +2,9 @@ Welcome to Meridian 59 .NET wiki.
 
 # News
 
+### 27 May 2015
+OgreClient 1.0.3.6 has been released! Visit the [wiki](https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre.Client) for downloads.
+
 ### 27 April 2015
 A new [SpellBot](https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Bot.Spell) has been released. This version unifies the configuration files partially with the OgreClient configuration.xml, so make sure to read the ChangeLog and XML comments carefully, your old configuration.xml is not compatible.
 
