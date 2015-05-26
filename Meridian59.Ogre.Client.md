@@ -7,7 +7,7 @@ A new 3D client for the classic MMORPG <a href="http://www.meridian59.com">Merid
 
 ## Requirements
 ### Hardware / OS
-  * Windows XP or later
+  * Windows XP or later (1.0.3.6+ requires Vista or later)
   * A SSE2 capable CPU (Intel P4/AMD Athlon64 - or later)
   * 32-Bit color displaysettings
   * A moderate powerful GPU (Radeon HD / Geforce 8 / Intel HD)
