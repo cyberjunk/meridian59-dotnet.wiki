@@ -39,8 +39,8 @@ You need to have at least Microsoft .NET 4.0 installed. Win8/8.1 have a decent v
     <td>Published</td>
   </tr>
   <tr>
-    <td><a href="https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.3.5/OgreClient-VANILLA.zip">1.0.3.5</a></td>
-    <td>2015/04/21</td>
+    <td><a href="https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.3.6/OgreClient-VANILLA.zip">1.0.3.6</a></td>
+    <td>2015/05/27</td>
   </tr>
   </table>
 </td>
