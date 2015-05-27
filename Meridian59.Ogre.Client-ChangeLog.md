@@ -1,4 +1,5 @@
   * **Version 1.0.3.7** (GIT)
+    + Both: Fixed an issue with the UI not losing focus on mouse-down on non-ui area, but only on mouse-up (not correctly losing focus e.g. on chatinput on mouse aim)
     + ...
 
   * **Version 1.0.3.6** (2015/05/27)
