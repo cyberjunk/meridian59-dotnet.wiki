@@ -11,9 +11,7 @@ A new 3D client for the classic MMORPG <a href="http://www.meridian59.com">Merid
   * A SSE2 capable CPU (Intel P4/AMD Athlon64 - or later)
   * 32-Bit color displaysettings
   * A moderate powerful GPU (Radeon HD / Geforce 8 / Intel HD)
-
-### Software
-You need to have at least Microsoft .NET 4.5.1 installed. Win8/8.1 have a decent version out of box installed. Windows 7 and Vista users may need to update their system to the latest version.
+  * Microsoft .NET 4.5.1 or later
 
 ## Downloads
 <table>
