@@ -9,7 +9,7 @@ OgreClient 1.0.3.6 has been released! Visit the [wiki](https://github.com/cyberj
 A new [SpellBot](https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Bot.Spell) has been released. This version unifies the configuration files partially with the OgreClient configuration.xml, so make sure to read the ChangeLog and XML comments carefully, your old configuration.xml is not compatible.
 
 ### 26 April 2015
-Polished, cleaned up and checked in an old utility to view ROO files in 3D - RooViewer!
+Polished, cleaned up and checked in an old utility to view ROO files - RooViewer!
 See [wiki](https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.RooViewer).
 
 ### 22 April 2015
