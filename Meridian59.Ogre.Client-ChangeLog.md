@@ -1,6 +1,7 @@
   * **Version 1.0.3.7** (GIT)
     + Both: Fixed an issue with the UI not losing input focus correctly on mouse-down on non-ui area
     + Both: Added chatcommand 'quit', goes back to character selection screen
+    + Both: Fixed an issue with the 'GuildInvite' action not assignable to an action button slot
     + ...
 
   * **Version 1.0.3.6** (2015/05/27)
