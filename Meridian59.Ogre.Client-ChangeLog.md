@@ -3,6 +3,7 @@
     + Both: Added chatcommand 'quit', goes back to character selection screen
     + Both: Fixed an issue with the 'GuildInvite' action not assignable to an action button slot
     + Both: Enabled 'copy & paste' for alias keys and values in options
+    + Both: Fixed an issue with the 'amount' field not editable for animated items in 'buy' or 'trade' window
     + ...
 
   * **Version 1.0.3.6** (2015/05/27)
