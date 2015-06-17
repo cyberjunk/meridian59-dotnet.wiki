@@ -4,6 +4,8 @@
     + Both: Fixed an issue with the 'GuildInvite' action not assignable to an action button slot
     + Both: Enabled 'copy & paste' for alias keys and values in options
     + Both: Fixed an issue with the 'amount' field not editable for animated items in 'buy' or 'trade' window
+    + Both: Added the 'About' box in the 'Options' giving credits to contributors, used engines, license owners etc.
+    + Both: Added some directional sun light (from the Caelum sun) to the map elements
     + ...
 
   * **Version 1.0.3.6** (2015/05/27)
