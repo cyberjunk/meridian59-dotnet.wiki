@@ -78,6 +78,10 @@ If your server updates, then you have to do basic 3 steps to make the bot functi
  * Finally copy the possibly updated _rsc0000.rsb_ from your client resource folder to the bot and and replace the one that you've set in configuration.xml (e.g. rsbfile="rsc0000-103.rsb")
 
 ## Changelog
+**2.1.0.7**
+ * Compatible with Update23 on 103 and german servers 112 (OpenMeridian) and 115 (Meridian 59)
+ * Server-Connections are defined slightly different now (can store multiple connections and use specific one)
+ * Supports ignoring players
 
 **2.1.0.6**
  * Compatible with Update 18 on 103.
