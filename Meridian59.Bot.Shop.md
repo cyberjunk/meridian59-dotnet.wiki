@@ -15,8 +15,8 @@ It will connect to a M59 server and automatically do trades and advertise offers
     <td>Published</td>
   </tr>
   <tr>
-    <td><a href="https://googledrive.com/host/0B-6rsj6uHlolaHlNVFJLOGZrdlE/ShopBot.zip">2.1.0.6</td>
-    <td>2015/01/21</td>
+    <td><a href="https://googledrive.com/host/0B-6rsj6uHlolTjZha0x6R3U5em8/2.1.0.7/ShopBot.zip">2.1.0.7</td>
+    <td>2015/06/23</td>
   </tr>
   </table>
 </td>
@@ -28,8 +28,8 @@ It will connect to a M59 server and automatically do trades and advertise offers
     <td>Published</td>
   </tr>
   <tr>
-    <td><a href="https://googledrive.com/host/0B-6rsj6uHlolaHlNVFJLOGZrdlE/ShopBot-VANILLA.zip">2.1.0.6</td>
-    <td>2015/01/21</td>
+    <td><a href="https://googledrive.com/host/0B-6rsj6uHlolTjZha0x6R3U5em8/2.1.0.7/ShopBot-VANILLA.zip">2.1.0.7</td>
+    <td>2015/06/23</td>
   </tr>
   </table>
 </td>
