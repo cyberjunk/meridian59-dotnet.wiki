@@ -9,7 +9,7 @@ It will connect to a M59 server and automatically perform tasks such as casting 
 <table>
 <tr>
 <td>
-  <b>OpenMeridian/103</b>
+  <b>OpenMeridian (103/112)</b>
   <table>
   <tr>
     <td>Version</td>
@@ -22,7 +22,7 @@ It will connect to a M59 server and automatically perform tasks such as casting 
   </table>
 </td>
 <td>
-  <b>Meridian59/101</b>
+  <b>Meridian59 (101/102/115)</b>
   <table>
   <tr>
     <td>Version</td>
