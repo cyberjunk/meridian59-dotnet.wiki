@@ -6,7 +6,7 @@
     + Both: Fixed an issue with the 'amount' field not editable for animated items in 'buy' or 'trade' window
     + Both: Added the 'About' box in the 'Options' giving credits to contributors, used engines, license owners etc.
     + Both: Added some directional sun light (from the Caelum sun) to the map elements
-    + Both: Added max length for some UI inputs such as globe titles and others
+    + Both: Added max length for some UI inputs such as news globe posting inputs and others
     + ...
 
   * **Version 1.0.3.6** (2015/05/27)
