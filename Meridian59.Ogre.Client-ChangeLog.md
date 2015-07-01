@@ -7,6 +7,7 @@
     + Both: Added the 'About' box in the 'Options' giving credits to contributors, used engines, license owners etc.
     + Both: Added some directional sun light (from the Caelum sun) to the map elements
     + Both: Added max length for some UI inputs such as news globe posting inputs and others
+    + Both: Implemented interactions with container objects such as chests (browse content by action 'activate', deposit by dropping inventory items on the object)
     + ...
 
   * **Version 1.0.3.6** (2015/05/27)
