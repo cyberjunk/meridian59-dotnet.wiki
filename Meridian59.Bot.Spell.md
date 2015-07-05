@@ -53,7 +53,7 @@ If your server updates, 3 steps are required to make the bot work again:
  * ...
 
 **1.8.0.0**
- * Unified large parts of the bot's configuration.xml with OgreClient.
+ * Minor changes
 
 **1.7.0.0**
  * WARNING: Changed configfile. New first sections 'resources' and 'connections' are equal to OgreClient config. You can copy&paste content of your old 'bot' tag, but you can not just continue to use your old bot configuration.xml
