@@ -5,6 +5,9 @@ Welcome to Meridian 59 .NET wiki.
 ### 05 July 2015
 BgfEditor 1.0.9 is available with small bugfixes. Visi the [wiki](https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.BgfEditor) for the download.
 
+### 23 June 2015
+New versions of ShopBot and SpellBot have been released. They have only minor changes, mostly to unify the configuration.xml interface between OgreClient and the bots, which allows them now to ignore players for example.
+
 ### 27 May 2015
 OgreClient 1.0.3.6 has been released! Visit the [wiki](https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre.Client) for downloads.
 
