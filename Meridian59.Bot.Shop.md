@@ -72,7 +72,7 @@ If you whisper the bot something he doesn't understand, he'll answer you with a 
  * Make sure to put 100% correct item names in your configuration.xml. If in doubt inspect the item in the client. For example you must not add plural 's' endings to names if they are not shown to you ingame in the item description - no matter if you want to buy/sell multiple of them.
 
 ## Adjusting for server-updates
-The bot requires an update-to-date 'rsc0000.rsb' string-dictionary file for the server it is connecting to. Therefore it is recommended to manually update the according '.rsb' file in bot folder 'resource/strings/' with each server-update.
+The bot requires an update-to-date 'rsc0000.rsb' string-dictionary file for the server it is connecting to. Therefore it is recommended to manually update the according '.rsb' file in bot folder 'resource/strings/' with each server-update. Replace the bot's 'rsc0000-XYZ.rsb' file with the one you can get from your gameclient's 'resource' folder.
 
 ## Changelog
 **2.1.0.7**
