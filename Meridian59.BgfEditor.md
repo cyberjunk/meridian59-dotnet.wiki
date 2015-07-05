@@ -24,8 +24,8 @@ Offers the following features:
   <td><b>Published</b></td>
 </tr>
 <tr>
-  <td><a href="https://googledrive.com/host/0B-6rsj6uHlolTmt1ODUyQUM4RHM/1.0.8.0/net-4.0-x86/BgfEditor.zip">1.0.8.0</a></td>
-  <td>2014/12/28</td>
+  <td><a href="https://googledrive.com/host/0B-6rsj6uHlolTmt1ODUyQUM4RHM/1.0.9.0/net-4.0-x86/BgfEditor.zip">1.0.9.0</a></td>
+  <td>2015/07/05</td>
 </tr>
 </table>
 
@@ -38,6 +38,9 @@ Offers the following features:
 <img src="https://googledrive.com/host/0B-6rsj6uHlolb1lQTG9ETUIyZ0E/bgfeditor2.png" alt="Screenshot" />
 
 ## Changelog
+**1.0.9.0**
+ * Fixed issues with input controls such as 'Name' and others in the 'Settings'. These were not correctly loaded from file and not correctly saved.
+ * Correctly unset old images from last file, when a new file is created or loaded.
 
 **1.0.8.0**
  * Fixed mass-export to BMP/XML (thx to Keen)
