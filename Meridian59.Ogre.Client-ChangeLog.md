@@ -1,4 +1,7 @@
   * **Version 1.0.3.7** (GIT)
+    + ...
+
+  * **Version 1.0.3.7** (2015/07/07)
     + Both: Fixed an issue with the UI not losing input focus correctly on mouse-down on non-ui area
     + Both: Added chatcommand 'quit', goes back to character selection screen
     + Both: Fixed an issue with the 'GuildInvite' action not assignable to an action button slot
@@ -7,9 +10,9 @@
     + Both: Added the 'About' box in the 'Options' giving credits to contributors, used engines, license owners etc.
     + Both: Added some directional sun light (from the Caelum sun) to the map elements
     + Both: Added max length for some UI inputs such as news globe posting inputs and others
-    + Both: Implemented interactions with container objects such as chests (browse content by action 'activate', deposit by dropping inventory items on the object)
+    + Both: Implemented interactions with container objects such as chests (browse content by action 'activate', defaultkey: U, deposit by dropping inventory items on the chest)
     + Both: More new roomtextures contributed by players
-    + ...
+    + Both: Updated .rsb files   
 
   * **Version 1.0.3.6** (2015/05/27)
     + 103: Compatible with Update 22
