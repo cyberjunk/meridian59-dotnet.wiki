@@ -2,6 +2,9 @@ Welcome to Meridian 59 .NET wiki.
 
 # News
 
+### 07 July 2015
+OgreClient 1.0.3.7 has been released! Visit the [wiki](https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre.Client) for downloads.
+
 ### 05 July 2015
 BgfEditor 1.0.9 is available with small bugfixes. Visi the [wiki](https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.BgfEditor) for the download.
 
