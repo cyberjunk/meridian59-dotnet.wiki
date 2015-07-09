@@ -50,11 +50,10 @@ A new 3D client for the classic MMORPG <a href="http://www.meridian59.com">Merid
 See <a href="https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre.Client-ChangeLog">wiki</a>
 
 ## How-To Run
- + Make sure you fulfill the requirements (Software/Hardware). See above.
+ + Make sure you fulfill the requirements (Software/Hardware).
  + Download the latest available build for your server (101/102 or 103)
  + Extract the folder in the zip to a location your user has full access to (e.g. Desktop, Documents, ...)
- + Run *Meridian59.Ogre.Client.exe* from either *x86* or *x64* subfolder.
- + Click the "Options", go to *Engine* and make sure proper window dimensions are set.
+ + Run *Meridian59.Ogre.Client.exe* from either *x86* or *x64* subfolder.ions are set.
  + Login and enjoy.
  + If you experience any issues, make sure to read the *Issues/FAQ* chapter below.
 
@@ -66,14 +65,13 @@ It is linked as a submodule in folder *Engine*.
 See <a href="https://github.com/cyberjunk/meridian59-dotnet/issues">issues</a> for a list of missing features and known bugs.
 
 ## Issues / FAQ
-  * If the game crashes at startup, it may tell you itself you are missing the _.NET Framework 4_ (or later) dependency.
+  * If the game crashes at startup, it may tell you itself you are missing the _.NET Framework 4.5.1_ (or later) dependency.
   * If Windows prevents you from executing the exe with a warning about it being downloaded from the Internet, then right-click the exe, go to properties and allow it to run by using the checkbox there.
   * If the game crashes at game-window initialization, make sure your GPU/display is set/capable of 32-Bit colors (may be an issue on VMs).
   * If the game crashes early at initialization, make sure you have put the game folder in a trusted/writeable location like "Desktop" or "Documents" (if in doubt). No UNC paths like \\server\\folder for example!.
-  * If you run your own builds from the SVN respository structure, make sure you have copied the not included BGF files. They are shipped with downloads, but are not stored in this repository!
+  * If you run your own builds from the GIT respository structure, make sure you have copied the not included BGF files. They are shipped with downloads, but are not stored in this repository!
   * Moving the game-window across displays will create a big lagspike.
-  * If you crash the loading-bar end. Try to disable the new-sky in the Options.
-  * If you have some heavy texture issues. Try disabling mipmaps in the Options.
+  * If you have some heavy texture issues. Try disabling 'Mipmaps' in the Options.
 
 If you still experience issues, please open an *issue* here in github with detailed info about the crash. Include your file *Ogre.log* and *CEGUI.log* from the application directory. Also attach the errormessages from OgreClient in your windows <a href="http://en.wikipedia.org/wiki/Event_Viewer">application log</a>.
 
