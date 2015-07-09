@@ -206,14 +206,6 @@ The row of numeric keys (1-0) on the keyboard is assigned to ActionButtons 1-10 
   <td>WIN7 x64</td>
   <td>Slow but basically OK</td>
 </tr>
-<tr>
-  <td>Netbook</td>
-  <td>INTEL ATOM SINGLE 1.66GHZ</td>
-  <td>1GB</td>
-  <td>INTEL GMA945</td>
-  <td>WINXP x86</td>
-  <td>Runs, but too slow, also texture issues on NonPow2</td>
-</tr>
 </table>
 
 ## More Screenshots
