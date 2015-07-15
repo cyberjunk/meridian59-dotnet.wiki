@@ -1,6 +1,7 @@
   * **Version 1.0.3.8** (GIT)
     + 103: Supports %r variables in chat
     + Both: Fixed some issues with the chat message construction
+    + Both: Slow down movements on water sectors correctly based on their 'depth' modifier flag
     + ...
 
   * **Version 1.0.3.7** (2015/07/07)
