@@ -1,4 +1,6 @@
   * **Version 1.0.3.8** (GIT)
+    + 103: Supports %r variables in chat
+    + Both: Fixed some issues with the chat message construction
     + ...
 
   * **Version 1.0.3.7** (2015/07/07)
