@@ -1,4 +1,5 @@
   * **Version 1.0.3.8** (GIT)
+    + 103: Fixed some issues with inventory sorting
     + 103: Supports new Quests information
     + 103: Supports %r variables in chat
     + Both: Fixed some issues with the chat message construction
