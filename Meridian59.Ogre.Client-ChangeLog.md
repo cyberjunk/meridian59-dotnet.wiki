@@ -4,6 +4,7 @@
     + 103: Supports %r variables in chat
     + Both: Don't 'pitch' 2D objects to face camera. Fixes issues with objects close to walls.
     + Both: Fixed changed aliases not working correctly until restart.
+    + Both: Added profiles for warrior, mage and hybrid to the avatar-creation-wizard.
     + Both: Fixed spellicons of recently bought spells not showing up in the action button grid slots until restart
     + Both: Fixed some issues with the chat message construction
     + Both: Slow down movements on water sectors correctly based on their 'depth' modifier flag
