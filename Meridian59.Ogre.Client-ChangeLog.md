@@ -2,7 +2,7 @@
     + 103: Fixed some issues with inventory sorting
     + 103: Supports new Quests information
     + 103: Supports %r variables in chat
-    + Both: Don't 'pitch' 2D objects to camera. Fixes issues with objects close to walls.
+    + Both: Don't 'pitch' 2D objects to face camera. Fixes issues with objects close to walls.
     + Both: Fixed changed aliases not working correctly until restart.
     + Both: Fixed spellicons of recently bought spells not showing up in the action button grid slots until restart
     + Both: Fixed some issues with the chat message construction
