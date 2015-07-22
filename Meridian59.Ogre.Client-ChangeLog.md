@@ -2,6 +2,7 @@
     + 103: Fixed some issues with inventory sorting
     + 103: Supports new Quests information
     + 103: Supports %r variables in chat
+    + Both: Adjusted movement collision detection to better match old client behaviour.
     + Both: Don't 'pitch' 2D objects to face camera. Fixes issues with objects close to walls getting invisible.
     + Both: Fixed changed aliases not working correctly until restart.
     + Both: Added profiles for warrior, mage and hybrid to the avatar-creation-wizard.
