@@ -1,4 +1,7 @@
-  * **Version 1.0.3.8** (GIT)
+  * **Version 1.0.3.9** (GIT)
+    + ...
+
+  * **Version 1.0.3.8** (2015/07/24)
     + 103: Fixed some issues with inventory sorting
     + 103: Supports new Quests information
     + 103: Supports %r variables in chat
@@ -9,7 +12,6 @@
     + Both: Fixed spellicons of recently bought spells not showing up in the action button grid slots until restart
     + Both: Fixed some issues with the chat message construction
     + Both: Slow down movements on water sectors correctly based on their 'depth' modifier flag
-    + ...
 
   * **Version 1.0.3.7** (2015/07/07)
     + Both: Fixed an issue with the UI not losing input focus correctly on mouse-down on non-ui area
