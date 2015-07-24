@@ -2,6 +2,9 @@ Welcome to Meridian 59 .NET wiki.
 
 # News
 
+### 24 July 2015
+OgreClient 1.0.3.8 has been released! Visit the [wiki](https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre.Client) for downloads.
+
 ### 07 July 2015
 OgreClient 1.0.3.7 has been released! Visit the [wiki](https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre.Client) for downloads.
 
