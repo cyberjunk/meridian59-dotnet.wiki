@@ -23,7 +23,7 @@ A new 3D client for the classic MMORPG <a href="http://www.meridian59.com">Merid
     <td>Published</td>
   </tr>
   <tr>
-    <td><a href="https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.3.8/OgreClient.zip">1.0.3.9</a></td>
+    <td><a href="https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.3.9/OgreClient.zip">1.0.3.9</a></td>
     <td>2015/08/19</td>
   </tr>
   </table>
