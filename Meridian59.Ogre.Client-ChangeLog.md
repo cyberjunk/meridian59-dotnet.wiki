@@ -1,7 +1,9 @@
-  * **Version 1.0.3.9** (GIT)
+  * **Version 1.0.4.0** (GIT)
+
+  * **Version 1.0.3.9** (2015/08/19)
+    + 103: Compatible with internal changes in Update25
     + 103: Supports new serverstring instead of string for titles in look-at-player-info
     + Both: Supports v5 RSB files with additional lanuage code
-    + ...
 
   * **Version 1.0.3.8** (2015/07/24)
     + 103: Fixed some issues with inventory sorting
