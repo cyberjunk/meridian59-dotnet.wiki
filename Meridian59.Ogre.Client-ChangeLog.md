@@ -1,4 +1,5 @@
   * **Version 1.0.4.0** (GIT)
+    + ...
 
   * **Version 1.0.3.9** (2015/08/19)
     + 103: Compatible with internal changes in Update25
