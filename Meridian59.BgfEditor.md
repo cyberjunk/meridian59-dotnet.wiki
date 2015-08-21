@@ -38,6 +38,11 @@ Offers the following features:
 <img src="https://googledrive.com/host/0B-6rsj6uHlolb1lQTG9ETUIyZ0E/bgfeditor2.png" alt="Screenshot" />
 
 ## Changelog
+**1.1.0.0**
+ * Allow passing file to open by commandline argument (can use 'open with' double-click in explorer)
+ * Added an icon to the exe file and window
+ * Correctly recognize 'crush32.dll' file also if in system32 (x86) or syswow64 (x64) folder
+
 **1.0.9.0**
  * Fixed issues with input controls such as 'Name' and others in the 'Settings'. These were not correctly loaded from file and not correctly saved.
  * Correctly unset old images from last file, when a new file is created or loaded.
