@@ -25,7 +25,7 @@ Offers the following features:
 </tr>
 <tr>
   <td><a href="https://googledrive.com/host/0B-6rsj6uHlolTmt1ODUyQUM4RHM/1.1.0.0/net-4.0-x86/BgfEditor.zip">1.1.0.0</a></td>
-  <td>2015/07/05</td>
+  <td>2015/08/21</td>
 </tr>
 </table>
 
