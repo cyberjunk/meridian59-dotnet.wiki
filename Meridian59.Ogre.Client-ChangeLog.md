@@ -1,4 +1,6 @@
   * **Version 1.0.4.0** (GIT)
+    + 103: Supports new preferences settings
+    + Both: Includes an new AdminUI for server admins
     + ...
 
   * **Version 1.0.3.9** (2015/08/19)
