@@ -11,6 +11,8 @@ A new 3D client for the classic MMORPG <a href="http://www.meridian59.com">Merid
   * 32-Bit color displaysettings
   * A moderate powerful GPU (Radeon HD / Geforce 8 / Late Intel HD)
   * Microsoft .NET 4.5.1 or later
+  * <a href="https://www.microsoft.com/en-US/download/details.aspx?id=40784">Visual C++ Redistributable Packages for Visual Studio 2013</a>
+  
 
 ## Downloads
 <table>
