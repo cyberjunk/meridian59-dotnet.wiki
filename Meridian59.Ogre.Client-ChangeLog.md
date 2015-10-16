@@ -1,7 +1,10 @@
   * **Version 1.0.4.0** (GIT)
-    + 103: Supports new preferences settings
-    + Both: Includes an new AdminUI for server admins
     + ...
+
+  * **Version 1.0.4.0** (2015/10/17)
+    + 103: Supports new preferences settings in 'Options' once player is logged in
+    + 103: Compatibility fixes for Update 26 (1.0.16.0)
+    + Both: Includes a new AdminUI for server admins (use old key-combo)
 
   * **Version 1.0.3.9** (2015/08/19)
     + 103: Compatible with internal changes in Update25
