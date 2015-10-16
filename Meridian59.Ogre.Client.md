@@ -6,7 +6,7 @@ A new 3D client for the classic MMORPG <a href="http://www.meridian59.com">Merid
 <img src="https://googledrive.com/host/0B-6rsj6uHlolV2ZGMjNQLUZiLXc/ogreclient_newscreen1.PNG" alt="Screenshot" />
 
 ## Requirements
-  * Windows Vista or later (OgreClient 1.0.3.5 was the last one supporting Windows XP)
+  * Windows Vista or later
   * A SSE2 capable CPU (Intel P4/AMD Athlon64 - or later, Athlon XP is NOT supported)
   * 32-Bit color displaysettings
   * A moderate powerful GPU (Radeon HD / Geforce 8 / Late Intel HD)
