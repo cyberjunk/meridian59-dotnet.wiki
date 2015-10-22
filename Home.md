@@ -2,6 +2,10 @@ Welcome to Meridian 59 .NET wiki.
 
 # News
 
+
+### 22 October 2015
+SpellBot 1.9.0.0 for OpenMeridian has been released. Visit the [wiki](https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Bot.Spell) for downloads.
+
 ### 17 October 2015
 OgreClient 1.0.4.0 for OpenMeridian has been released due to Update26! Visit the [wiki](https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre.Client) for downloads.
 
