@@ -46,8 +46,11 @@ Adjust the file "configuration.xml" to your needs. There is a detailed explanati
 The bot requires an update-to-date 'rsc0000.rsb' string-dictionary file for the server it is connecting to. Therefore it is recommended to manually update the according '.rsb' file in bot folder 'resource/strings/' with each server-update. Replace the bot's 'rsc0000-XYZ.rsb' file with the one you can get from your gameclient's 'resource' folder.
 
 ## Changelog
-**1.9.0.0 (GIT)**
+**2.0.0.0 (GIT)**
  * ...
+
+**1.9.0.0**
+ * Compatibility updates for 103/112
 
 **1.8.0.0**
  * Minor changes
