@@ -16,8 +16,8 @@ It will connect to a M59 server and automatically perform tasks such as casting 
     <td>Published</td>
   </tr>
   <tr>
-    <td><a href="https://googledrive.com/host/0B-6rsj6uHlolX0s3RWl0cDRneFk/1.9.0.0/SpellBot.zip">1.9.0.0</td>
-    <td>2015/10/22</td>
+    <td><a href="https://googledrive.com/host/0B-6rsj6uHlolX0s3RWl0cDRneFk/1.9.0.1/SpellBot.zip">1.9.0.1</td>
+    <td>2015/11/21</td>
   </tr>
   </table>
 </td>
