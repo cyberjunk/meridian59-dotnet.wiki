@@ -1,5 +1,5 @@
 ## Description
-<a href="https://github.com/cyberjunk/meridian59-dotnet/tree/master/Meridian59.DebugUI">The DebugUI library</a> offers a .NET Form based UI to display lots of useful debug/developer info within a client project. The *ExampleClient* and the *OgreClient* (in debug mode) will automatically open this debug form.
+<a href="https://github.com/cyberjunk/meridian59-dotnet/tree/master/Meridian59.AdminUI">The AdminUIlibrary</a> offers a .NET Form based admin and developer UI to display lots of useful debug/developer info within a client project.
 
 ## Screenshots
 
