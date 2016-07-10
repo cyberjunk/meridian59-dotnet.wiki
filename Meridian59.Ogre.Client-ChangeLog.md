@@ -16,7 +16,8 @@
     + Fixed flickering spell, action and inventory object icon when dragged
     + Fixed issue with black object-names in UI introduced with OgreClient 1.0.4.3
     + New and consistent UI theme (by Morbus)
-    + More responsive elements (blinking cursor for text-input, animation on hp/mp/vigor changes) 
+    + More responsive elements (blinking cursor for text-input, animation on hp/mp/vigor changes)
+    + Several other UI improvements
   
   * **Version 1.0.4.3** (-)
     + See changelog on 105/112
