@@ -3,6 +3,7 @@
     + Migrated to .NET 4.6.1
     + Updated several third party libraries (libPNG, FreeImage, ...)
     + Reduced executable sizes by up to 40%
+    + Reduced .mesh file-sizes and upgraded their version
     + Patcher now requires Admin rights (but will speed-up OgreClient startup by magnitudes)
     + Implemented proper object texture cache (fixed memory issues in very long sessions)
     + Fixed issue with some uppercase object names drawn incorrectly into two lines
