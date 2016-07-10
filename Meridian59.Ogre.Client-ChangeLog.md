@@ -13,6 +13,7 @@
     + Holding down the mouse on the minimap-corners won't incorrectly drag the map anymore.
     + The minimap objects will be displayed like in classic client now (with inner/outter colors for some objects etc.)
     + Fixed a rare crash issue in 'Trade' window if the offered items amount was clicked
+    + Fixed flickering spell, action and inventory object icon when dragged
     + New and consistent UI theme (by Morbus)
     + More responsive elements (blinking cursor for text-input, animation on hp/mp/vigor changes) 
   
