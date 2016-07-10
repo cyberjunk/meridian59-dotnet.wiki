@@ -12,7 +12,7 @@
     + The minimap objects will be displayed like in classic client now (with inner/outter colors for some objects etc.)
     + Fixed a rare crash issue in 'Trade' window if the offered items amount was clicked
     + New and consistent UI theme (by Morbus)
-    + More responsive elements (blinking cursor, better hovering) 
+    + More responsive elements (blinking cursor for text-input, animation on hp/mp/vigor changes) 
   
   * **Version 1.0.4.3** (-)
     + See changelog on 105/112
