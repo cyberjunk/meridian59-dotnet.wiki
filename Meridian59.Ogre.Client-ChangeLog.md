@@ -1,5 +1,26 @@
+  * **Version 1.0.4.3** (GIT)
+    + Migrated to Visual Studio 2015
+    + Updated several third party libraries (libPNG, FreeImage, ...)
+    + Reduced executable sizes by up to 40%
+    + Patcher now requires Admin rights (but will speed-up OgreClient startup by magnitudes)
+    + Implemented proper object texture cache (fixed memory issues in very long sessions)
+    + Fixed issue with some uppercase object names drawn incorrectly into two lines
+    + Several small performance tweaks
+    + The minimap can now be resized (hold down your assigned modifier key while you mouse-wheel on it)
+    + Holding down the mouse on the minimap-corners won't incorrectly drag the map anymore.
+    + The minimap objects will be displayed like in classic client now (with inner/outter colors for some objects etc.)
+    + Fixed a rare crash issue in 'Trade' window if the offered items amount was clicked
+    + New and consistent UI theme (by Morbus)
+    + More responsive elements (blinking cursor, better hovering) 
+  
+  * **Version 1.0.4.3** (GIT)
+    + See changelog on 105/112
+
+  * **Version 1.0.4.2** (GIT)
+    + See changelog on 105/112
+
   * **Version 1.0.4.1** (GIT)
-    + ...
+    + See changelog on 105/112
 
   * **Version 1.0.4.0** (2015/10/17)
     + 103: Supports new preferences settings in 'Options' once player is logged in
