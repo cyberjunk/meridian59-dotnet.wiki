@@ -1,5 +1,6 @@
   * **Version 1.0.4.4** (2016/07/10)
     + Migrated to Visual Studio 2015
+    + Migrated to .NET 4.6.1
     + Updated several third party libraries (libPNG, FreeImage, ...)
     + Reduced executable sizes by up to 40%
     + Patcher now requires Admin rights (but will speed-up OgreClient startup by magnitudes)
