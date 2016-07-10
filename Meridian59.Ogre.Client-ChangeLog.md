@@ -1,4 +1,4 @@
-  * **Version 1.0.4.3** (GIT)
+  * **Version 1.0.4.4** (2016/07/10)
     + Migrated to Visual Studio 2015
     + Updated several third party libraries (libPNG, FreeImage, ...)
     + Reduced executable sizes by up to 40%
@@ -13,13 +13,13 @@
     + New and consistent UI theme (by Morbus)
     + More responsive elements (blinking cursor, better hovering) 
   
-  * **Version 1.0.4.3** (GIT)
+  * **Version 1.0.4.3** (-)
     + See changelog on 105/112
 
-  * **Version 1.0.4.2** (GIT)
+  * **Version 1.0.4.2** (-)
     + See changelog on 105/112
 
-  * **Version 1.0.4.1** (GIT)
+  * **Version 1.0.4.1** (-)
     + See changelog on 105/112
 
   * **Version 1.0.4.0** (2015/10/17)
