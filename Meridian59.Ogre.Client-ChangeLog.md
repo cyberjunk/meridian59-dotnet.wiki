@@ -14,6 +14,7 @@
     + The minimap objects will be displayed like in classic client now (with inner/outter colors for some objects etc.)
     + Fixed a rare crash issue in 'Trade' window if the offered items amount was clicked
     + Fixed flickering spell, action and inventory object icon when dragged
+    + Fixed issue with black object-names in UI introduced with OgreClient 1.0.4.3
     + New and consistent UI theme (by Morbus)
     + More responsive elements (blinking cursor for text-input, animation on hp/mp/vigor changes) 
   
