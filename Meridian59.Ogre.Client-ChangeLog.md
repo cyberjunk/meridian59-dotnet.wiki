@@ -6,6 +6,7 @@
     + Patcher now requires Admin rights (but will speed-up OgreClient startup by magnitudes)
     + Implemented proper object texture cache (fixed memory issues in very long sessions)
     + Fixed issue with some uppercase object names drawn incorrectly into two lines
+    + Fixed issue with demo scene at login not correctly reloaded after logout
     + Several small performance tweaks
     + The minimap can now be resized (hold down your assigned modifier key while you mouse-wheel on it)
     + Holding down the mouse on the minimap-corners won't incorrectly drag the map anymore.
