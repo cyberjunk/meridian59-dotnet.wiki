@@ -4,6 +4,7 @@
     + Updated several third party libraries (libPNG, FreeImage, ...)
     + Reduced executable sizes by up to 40%
     + Reduced .mesh file-sizes, added LOD levels and upgraded their version
+    + Reduced room loading times
     + Patcher now requires Admin rights (but will speed-up OgreClient startup by magnitudes)
     + Implemented proper object texture cache (fixed memory issues in very long sessions)
     + Fixed issue with some uppercase object names drawn incorrectly into two lines
