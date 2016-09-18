@@ -2,7 +2,7 @@
     + Improved UI theme
     + Save and restore the previous open/close state of windows like Inventory, Chat, ..
     + Some new high resolution room textures
-    + Enable several Actions (Buy, Trade, ...) to work without a target (uses closest in front instead, like in classic client). Added some smart target selection: Trying to loot with an unlootable target will still popup the lootlist. Also trying to buy while having a current target, which can't be bought from, will popup the offers from the closest NPC if any.
+    + Added smart target selection for several actions like 'buy' or 'get'. These work without a target now (uses closest in front instead, like in classic client). Also trying to loot with an unlootable target will now popup the loot-list and trying to buy from a current target, which has no offers, will popup the offers from the closest NPC instead (if any).
     + Fixed an issue with sounds sometimes playing incorrectly at full volume for a short moment
     + Added new white minimap dot for players which have PvP fully disabled
     + Adjusted the default keybinding to better match the classic client (and ingame description on signs)
