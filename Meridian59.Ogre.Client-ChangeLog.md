@@ -1,3 +1,12 @@
+  * **Version 1.0.4.5** (2016/09/18)
+    + Improved UI theme
+    + Save and restore the previous open/close state of windows like Inventory, Chat, ..
+    + Some new high resolution room textures
+    + Enable several Actions (Buy, Trade, ...) to work without a target (uses closest in front instead, like in classic client)
+    + Fixed an issue with sounds sometimes playing incorrectly at full volume for a short moment
+    + Added new white minimap dot for players which have PvP fully disabled
+    + Adjusted the default keybinding to better match the classic client (and ingame description on signs)
+
   * **Version 1.0.4.4** (2016/07/10)
     + Migrated to Visual Studio 2015
     + Migrated to .NET 4.6.1
