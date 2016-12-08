@@ -1,4 +1,4 @@
- * **Version 1.0.4.6** (????/??/??)
+  * **Version 1.0.4.6** (????/??/??)
     + Fixed a rare bug preventing the user from correctly using "quit" and login again afterwards. Some players got stuck in the welcome screen without any further window.
     + Fixed icky-cave exit
     + Fixed magic item names not showing correctly in orange
