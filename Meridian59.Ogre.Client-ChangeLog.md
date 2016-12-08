@@ -1,3 +1,9 @@
+ * **Version 1.0.4.6** (????/??/??)
+    + Fixed a rare bug preventing the user from correctly using "quit" and login again afterwards. Some players got stuck in the welcome screen without any further window.
+    + Fixed icky-cave exit
+    + Fixed magic item names not showing correctly in orange
+    + Added "balance" and "appeal" chat commands.
+    
   * **Version 1.0.4.5** (2016/09/18)
     + Improved UI theme
     + Save and restore the previous open/close state of windows like Inventory, Chat, ..
