@@ -2,7 +2,7 @@
     + Discard network messages which are sent in between BP_REQ_QUIT and its BP_QUIT response. Fixes a rare bug preventing the user from correctly using "quit" and login again afterwards. Some players got stuck in the welcome screen without any further window showing.
     + Fixed icky-cave exit
     + Fixed magic item names not showing correctly in orange
-    + Added "balance" and "appeal" chat commands.
+    + Added "balance", "appeal" and "time" chat commands.
     
   * **Version 1.0.4.5** (2016/09/18)
     + Improved UI theme
