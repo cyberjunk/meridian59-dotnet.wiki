@@ -24,8 +24,8 @@ Offers the following features:
   <td><b>Published</b></td>
 </tr>
 <tr>
-  <td><a href="https://googledrive.com/host/0B-6rsj6uHlolTmt1ODUyQUM4RHM/1.1.0.0/net-4.0-x86/BgfEditor.zip">1.1.0.0</a></td>
-  <td>2015/08/21</td>
+  <td><a href="https://googledrive.com/host/0B-6rsj6uHlolTmt1ODUyQUM4RHM/1.2.0.0/net-4.0-x86/BgfEditor.zip">1.2.0.0</a></td>
+  <td>2016/01/12</td>
 </tr>
 </table>
 
@@ -38,6 +38,10 @@ Offers the following features:
 <img src="https://googledrive.com/host/0B-6rsj6uHlolb1lQTG9ETUIyZ0E/bgfeditor2.png" alt="Screenshot" />
 
 ## Changelog
+**1.2.0.0**
+ * Added support for converting BGF from very early Vale of Sorrow edition.
+ * Added support to import frames from various formats (JPG/PNG/BMP, 8-Bit/24-Bit/32-Bit)
+
 **1.1.0.0**
  * Allow passing file to open by commandline argument (can use 'open with' double-click in explorer)
  * Added an icon to the exe file and window
