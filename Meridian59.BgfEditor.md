@@ -1,7 +1,7 @@
 ## Description
 BgfEditor is a tool designed to handle BGF files. BGF files are containers storing compressed images and additional data. 
 
-<img src="https://googledrive.com/host/0B-6rsj6uHlolb1lQTG9ETUIyZ0E/bgfeditor1.png" alt="Screenshot" />
+<img src="https://drive.google.com/uc?export=download&id=0B-6rsj6uHlolR1JmbGhScDV4TEk" alt="Screenshot" />
 
 ## Details
 Offers the following features:
