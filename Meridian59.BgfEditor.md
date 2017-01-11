@@ -33,7 +33,7 @@ Offers the following features:
 <a href="https://drive.google.com/uc?export=download&id=0B-6rsj6uHlolWENVaWMteFRMQ28">Download</a> the Meridian 59 default palette in GIMP palette format (.gpl).
 
 ## More Screenshots
-<img src="https://googledrive.com/host/0B-6rsj6uHlolb1lQTG9ETUIyZ0E/bgfeditor2.png" alt="Screenshot" />
+<img src="https://drive.google.com/uc?export=download&id=0B-6rsj6uHlolWEFqZHVvN2hVQWs" alt="Screenshot" />
 
 ## Changelog
 **1.2.0.0**
