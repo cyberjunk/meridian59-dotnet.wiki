@@ -24,7 +24,7 @@ Offers the following features:
   <td><b>Published</b></td>
 </tr>
 <tr>
-  <td><a href="https://googledrive.com/host/0B-6rsj6uHlolTmt1ODUyQUM4RHM/1.2.0.0/net-4.0-x86/BgfEditor.zip">1.2.0.0</a></td>
+  <td><a href="https://drive.google.com/open?id=0B-6rsj6uHlolR01DbEFxZWxnSXc">1.2.0.0</a></td>
   <td>2016/01/12</td>
 </tr>
 </table>
