@@ -29,10 +29,8 @@ Offers the following features:
 </tr>
 </table>
 
-<a href="https://googledrive.com/host/0B-6rsj6uHlolTmt1ODUyQUM4RHM/">All downloads</a>
-
 ## GIMP palette
-<a href="https://googledrive.com/host/0B-6rsj6uHlolV2ZGMjNQLUZiLXc/Meridian59.gpl">Download</a> the Meridian 59 default palette in GIMP palette format (.gpl).
+<a href="https://drive.google.com/uc?export=download&id=0B-6rsj6uHlolWENVaWMteFRMQ28">Download</a> the Meridian 59 default palette in GIMP palette format (.gpl).
 
 ## More Screenshots
 <img src="https://googledrive.com/host/0B-6rsj6uHlolb1lQTG9ETUIyZ0E/bgfeditor2.png" alt="Screenshot" />
