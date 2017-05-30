@@ -1,4 +1,4 @@
-* **Version 1.0.4.9** (????/??/??)
+  * **Version 1.0.4.9** (????/??/??)
     + Rendering: Object name labels increased quality, scaling and performance
     + Rendering: Moon and Sun are now always enabled regardless of 'New Sky' setting in options
     + Rendering: Directional light from sun or moon is now enabled regardless of 'New Sky' setting in options
