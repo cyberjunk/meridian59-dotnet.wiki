@@ -1,3 +1,30 @@
+* **Version 1.0.4.9** (????/??/??)
+    + Rendering: Object name labels increased quality, scaling and performance
+    + Rendering: Moon and Sun are now always enabled regardless of 'New Sky' setting in options
+    + Rendering: Directional light from sun or moon is now enabled regardless of 'New Sky' setting in options
+    + Rendering: Legacy 2D objects (e.g. players) are now affected by sun/moon light
+    + Rendering: Drastically improved rendering performance of rooms with many active lights
+    + Rendering: Remove most of the big performance penalty caused by moving sectors
+    + Rendering: Fixed camera and name label adjustements for object size changes (e.g. morph and back)
+    + Chat: History is not reset on quit only on shutdown
+    + Chat: History increased from 100 to 200 messages
+    + Chat: Can be flipped to 'plain' mode and back by right mouseclick (allows copy+paste)
+    + Mininmap: Wall thickness increased
+    + Mininmap: Player and objects have fixed size regardless of zoom
+    + Mininmap: Offloaded to background thread (more FPS in game)
+    + Mininmap: Size can only be adjusted in 32 pixel increments (HW requirement for performance)
+    + Other: Fixed new mail each open/refresh
+    + Other: Pressing ESC on "drop amount window" caused the amount to disappear not the window
+    + Other: Fixed ActionButton re-assignment not saved on quit
+    + Other: Globe & Mail text stays (even on quit/toon change) until sent or client shutdown
+    + Other: Confirm/YesNo Popup can be dismissed using Return/ESC (No is default for YesNo)
+    + Other: Get back from 'welcome' to 'login' also by ESC if focus is on background
+    + Other: Fixed bug preventing rotation-keys to work while left-mouse button was down (first person?)
+    + Other: Smoothened stepping up effect on objects (also avatar), fixes camera stuttering when walking stairs up
+    + Other: Support for loading several Ogre related resources from ZIP instead of a folder
+    + Other: Fixed crash on DM command after Admin UI has been opened and closed
+    + Other: Speed-up room geometry creation time
+  
   * **Version 1.0.4.6** (????/??/??)
     + Discard network messages which are sent in between BP_REQ_QUIT and its BP_QUIT response. Fixes a rare bug preventing the user from correctly using "quit" and login again afterwards. Some players got stuck in the welcome screen without any further window showing.
     + Fixed icky-cave exit
