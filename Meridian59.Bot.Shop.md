@@ -8,15 +8,15 @@ It will connect to a M59 server and automatically do trades and advertise offers
 <table>
 <tr>
 <td>
-  <b>OpenMeridian (103/112)</b>
+  <b>MeridianNext (105/112/200)</b>
   <table>
   <tr>
     <td>Version</td>
     <td>Published</td>
   </tr>
   <tr>
-    <td><a href="https://googledrive.com/host/0B-6rsj6uHlolTjZha0x6R3U5em8/2.1.0.8/ShopBot.zip">2.1.0.8</td>
-    <td>2015/11/21</td>
+    <td><a href="https://drive.google.com/open?id=0B-6rsj6uHlolVU12RFU1N3dxVEk">2.1.0.9</td>
+    <td>2017/06/08</td>
   </tr>
   </table>
 </td>
@@ -28,7 +28,7 @@ It will connect to a M59 server and automatically do trades and advertise offers
     <td>Published</td>
   </tr>
   <tr>
-    <td><a href="https://googledrive.com/host/0B-6rsj6uHlolTjZha0x6R3U5em8/2.1.0.7/ShopBot-VANILLA.zip">2.1.0.7</td>
+    <td><a href="https://drive.google.com/open?id=0B-6rsj6uHlolTkc1VmlsWXMxeEk">2.1.0.7</td>
     <td>2015/06/23</td>
   </tr>
   </table>
@@ -36,7 +36,7 @@ It will connect to a M59 server and automatically do trades and advertise offers
 </tr>
 </table>
 
-<a href="https://googledrive.com/host/0B-6rsj6uHlolTjZha0x6R3U5em8">All downloads</a> 
+<a href="https://drive.google.com/open?id=0B-6rsj6uHlolTjZha0x6R3U5em8">All downloads</a> 
 
 ## Configuration
 Adjust the file "configuration.xml" to your needs. There is a detailed explanation of all the values in it. Make sure to replace my default admin-entry "Sha'Krune".
