@@ -9,15 +9,15 @@ It will connect to a M59 server and automatically perform tasks such as casting 
 <table>
 <tr>
 <td>
-  <b>OpenMeridian (103/112)</b>
+  <b>MeridianNext (105/112/200)</b>
   <table>
   <tr>
     <td>Version</td>
     <td>Published</td>
   </tr>
   <tr>
-    <td><a href="https://googledrive.com/host/0B-6rsj6uHlolX0s3RWl0cDRneFk/1.9.0.1/SpellBot.zip">1.9.0.1</td>
-    <td>2015/11/21</td>
+    <td><a href="https://drive.google.com/open?id=0B-6rsj6uHlolcmJNRnFkUEdGOWM">1.9.0.2</td>
+    <td>2017/06/08</td>
   </tr>
   </table>
 </td>
@@ -29,7 +29,7 @@ It will connect to a M59 server and automatically perform tasks such as casting 
     <td>Published</td>
   </tr>
   <tr>
-    <td><a href="https://googledrive.com/host/0B-6rsj6uHlolX0s3RWl0cDRneFk/1.8.0.0/SpellBot-VANILLA.zip">1.8.0.0</td>
+    <td><a href="https://drive.google.com/open?id=0B-6rsj6uHlolNWZoRmNQdVNqdlU">1.8.0.0</td>
     <td>2015/06/23</td>
   </tr>
   </table>
@@ -37,7 +37,7 @@ It will connect to a M59 server and automatically perform tasks such as casting 
 </tr>
 </table>
 
-<a href="https://googledrive.com/host/0B-6rsj6uHlolX0s3RWl0cDRneFk">All downloads</a> 
+<a href="https://drive.google.com/open?id=0B-6rsj6uHlolX0s3RWl0cDRneFk">All downloads</a> 
 
 ## Configuration
 Adjust the file "configuration.xml" to your needs. There is a detailed explanation of all the values in it. Make sure to replace my default admin-entry "Sha'Krune".
