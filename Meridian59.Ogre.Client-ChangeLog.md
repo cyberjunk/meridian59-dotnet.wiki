@@ -12,6 +12,7 @@
     + Chat: History is not reset on quit only on shutdown
     + Chat: History increased from 100 to 200 messages
     + Chat: Can be flipped to 'plain' mode and back by right mouseclick (allows copy+paste)
+    + Chat: Fixed issue with holding Shift down causing first key to be repeated several times
     + Mininmap: Wall thickness increased
     + Mininmap: Player and objects have fixed size regardless of zoom
     + Mininmap: Offloaded to background thread (more FPS in game)
