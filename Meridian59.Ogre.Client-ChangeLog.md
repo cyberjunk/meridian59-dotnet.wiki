@@ -6,6 +6,7 @@
     + Rendering: Drastically improved rendering performance of rooms with many active lights
     + Rendering: Remove most of the big performance penalty caused by moving sectors
     + Rendering: Fixed camera and name label adjustements for object size changes (e.g. morph and back)
+    + Rendering: Frenzy sky is red at night (only at night)
     + Camera: Added collisions with room as well as zoom and pitch limits (editable in configuration.xml)
     + Camera: Smoother aiming
     + Chat: History is not reset on quit only on shutdown
@@ -15,6 +16,7 @@
     + Mininmap: Player and objects have fixed size regardless of zoom
     + Mininmap: Offloaded to background thread (more FPS in game)
     + Mininmap: Size can only be adjusted in 32 pixel increments (HW requirement for performance)
+    + Other: Fixed issue with loadingbar being slower with VSync enabled
     + Other: Fixed new mail each open/refresh
     + Other: Pressing ESC on "drop amount window" caused the amount to disappear not the window
     + Other: Fixed ActionButton re-assignment not saved on quit
