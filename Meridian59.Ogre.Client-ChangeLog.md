@@ -6,6 +6,8 @@
     + Rendering: Drastically improved rendering performance of rooms with many active lights
     + Rendering: Remove most of the big performance penalty caused by moving sectors
     + Rendering: Fixed camera and name label adjustements for object size changes (e.g. morph and back)
+    + Camera: Added collisions with room as well as zoom and pitch limits (editable in configuration.xml)
+    + Camera: Smoother aiming
     + Chat: History is not reset on quit only on shutdown
     + Chat: History increased from 100 to 200 messages
     + Chat: Can be flipped to 'plain' mode and back by right mouseclick (allows copy+paste)
@@ -17,6 +19,7 @@
     + Other: Pressing ESC on "drop amount window" caused the amount to disappear not the window
     + Other: Fixed ActionButton re-assignment not saved on quit
     + Other: Globe & Mail text stays (even on quit/toon change) until sent or client shutdown
+    + Other: Fixed creating too large mails that get discarded/lost.
     + Other: Confirm/YesNo Popup can be dismissed using Return/ESC (No is default for YesNo)
     + Other: Get back from 'welcome' to 'login' also by ESC if focus is on background
     + Other: Fixed bug preventing rotation-keys to work while left-mouse button was down (first person?)
@@ -24,6 +27,11 @@
     + Other: Support for loading several Ogre related resources from ZIP instead of a folder
     + Other: Fixed crash on DM command after Admin UI has been opened and closed
     + Other: Speed-up room geometry creation time
+    + Other: Upgraded Ogre from 1.10.0 to 1.10.5
+    + Other: Upgraded CEGUI from 0.8.5 to 0.8.7
+    + Other: Fixed issue with 2D objects being drawn unnecessarily many times at once (BP_CHANGE)
+    + Other: Improved image cache handling, reduce micro lags due to large removes at once.
+    + Other: Fixed issue with avatar drawing incorrectly for a very short moment when entering a map.
   
   * **Version 1.0.4.6** (????/??/??)
     + Discard network messages which are sent in between BP_REQ_QUIT and its BP_QUIT response. Fixes a rare bug preventing the user from correctly using "quit" and login again afterwards. Some players got stuck in the welcome screen without any further window showing.
