@@ -7,6 +7,7 @@
     + Rendering: Remove most of the big performance penalty caused by moving sectors
     + Rendering: Fixed camera and name label adjustements for object size changes (e.g. morph and back)
     + Rendering: Frenzy sky is red at night (only at night)
+    + Rendering: Added support for XLatOverride effect (e.g. used in Phase white-blending)
     + Camera: Added collisions with room as well as zoom and pitch limits (editable in configuration.xml)
     + Camera: Smoother aiming
     + Chat: History is not reset on quit only on shutdown
@@ -35,6 +36,8 @@
     + Other: Fixed issue with 2D objects being drawn unnecessarily many times at once (BP_CHANGE)
     + Other: Improved image cache handling, reduce micro lags due to large removes at once.
     + Other: Fixed issue with avatar drawing incorrectly for a very short moment when entering a map.
+    + Other: Fixed issue with local avatar orientation not fully synced with server on aiming/yawing stop
+    + Other: Improved support for switching monitors (still needs restart, but shouldn't crash or hang)
   
   * **Version 1.0.4.6** (????/??/??)
     + Discard network messages which are sent in between BP_REQ_QUIT and its BP_QUIT response. Fixes a rare bug preventing the user from correctly using "quit" and login again afterwards. Some players got stuck in the welcome screen without any further window showing.
