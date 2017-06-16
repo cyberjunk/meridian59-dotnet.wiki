@@ -3,29 +3,37 @@
     + Rendering: Moon and Sun are now always enabled regardless of 'New Sky' setting in options
     + Rendering: Directional light from sun or moon is now enabled regardless of 'New Sky' setting in options
     + Rendering: Legacy 2D objects (e.g. players) are now affected by sun/moon light
-    + Rendering: Drastically improved rendering performance of rooms with many active lights
+    + Rendering: Improved rendering performance of rooms with many active lights
     + Rendering: Remove most of the big performance penalty caused by moving sectors
     + Rendering: Fixed camera and name label adjustements for object size changes (e.g. morph and back)
     + Rendering: Frenzy sky is red at night (only at night)
     + Rendering: Added support for XLatOverride effect (e.g. used in Phase white-blending)
+    + Rendering: Fixed issue with 2D objects being drawn unnecessarily many times at once (BP_CHANGE)    
+    + Rendering: Fixed issue with avatar drawing incorrectly for a very short moment when entering a map.
+    + Rendering: ParticleSystems must now define groups which they should be active (fix UW flames always on)
     + Camera: Added collisions with room as well as zoom and pitch limits (editable in configuration.xml)
     + Camera: Smoother aiming
-    + Chat: History is not reset on quit only on shutdown
+    + Chat: History is not reset on quit anymore, only on shutdown
     + Chat: History increased from 100 to 200 messages
     + Chat: Can be flipped to 'plain' mode and back by right mouseclick (allows copy+paste)
-    + Chat: Fixed issue with holding Shift down causing first key to be repeated several times
+    + Chat: Fixed issue with holding Shift or Ctrl down causing first key to be repeated several times
+    + Chat: Translate existing chathistory on language change (limited if server is changed or players offline)
+    + Chat: Fixed issue with paste action possibly triggered twice
+    + Chat: Added german chatcommand triggers 'm' and 'mitteilen' for broadcast
     + Mininmap: Wall thickness increased
     + Mininmap: Player and objects have fixed size regardless of zoom
     + Mininmap: Offloaded to background thread (more FPS in game)
     + Mininmap: Size can only be adjusted in 32 pixel increments (HW requirement for performance)
-    + Other: Fixed issue with loadingbar being slower with VSync enabled
-    + Other: Fixed new mail each open/refresh
-    + Other: Pressing ESC on "drop amount window" caused the amount to disappear not the window
-    + Other: Fixed ActionButton re-assignment not saved on quit
-    + Other: Globe & Mail text stays (even on quit/toon change) until sent or client shutdown
-    + Other: Fixed creating too large mails that get discarded/lost.
-    + Other: Confirm/YesNo Popup can be dismissed using Return/ESC (No is default for YesNo)
-    + Other: Get back from 'welcome' to 'login' also by ESC if focus is on background
+    + Language: Correctly translate existing actionbutton spell/item names on language change (fix for gone on reload)
+    + UI: Fixed issue with loadingbar being slower with VSync enabled
+    + UI: Fixed new mail each open/refresh
+    + UI: Pressing ESC on "drop amount window" caused the amount to disappear not the window
+    + UI: Fixed ActionButton re-assignment not saved on quit
+    + UI: Globe & Mail text stays (even on quit/toon change) until sent or client shutdown
+    + UI: Fixed creating too large mails that get discarded/lost.
+    + UI: Confirm/YesNo Popup can be dismissed using Return/ESC (No is default for YesNo)
+    + UI: Get back from 'welcome' to 'login' also by ESC if focus is on background
+    + UI: Show name of spell/action/item in tooltip of actionbuttons
     + Other: Fixed bug preventing rotation-keys to work while left-mouse button was down (first person?)
     + Other: Smoothened stepping up effect on objects (also avatar), fixes camera stuttering when walking stairs up
     + Other: Support for loading several Ogre related resources from ZIP instead of a folder
@@ -33,11 +41,11 @@
     + Other: Speed-up room geometry creation time
     + Other: Upgraded Ogre from 1.10.0 to 1.10.5
     + Other: Upgraded CEGUI from 0.8.5 to 0.8.7
-    + Other: Fixed issue with 2D objects being drawn unnecessarily many times at once (BP_CHANGE)
-    + Other: Improved image cache handling, reduce micro lags due to large removes at once.
-    + Other: Fixed issue with avatar drawing incorrectly for a very short moment when entering a map.
+    + Other: Improved image cache handling, reduce micro lags due to large removals at once.
     + Other: Fixed issue with local avatar orientation not fully synced with server on aiming/yawing stop
-    + Other: Improved support for switching monitors (still needs restart, but shouldn't crash or hang)
+    + Other: Improved support for switching monitors (still might need restart, but shouldn't crash or hang)
+    + Other: Additionally 'prepare' OgreResource groups at loading-stage (even if not preloaded)
+    + Other: More dev-data in Stats-Window
   
   * **Version 1.0.4.6** (????/??/??)
     + Discard network messages which are sent in between BP_REQ_QUIT and its BP_QUIT response. Fixes a rare bug preventing the user from correctly using "quit" and login again afterwards. Some players got stuck in the welcome screen without any further window showing.
