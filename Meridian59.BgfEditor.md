@@ -24,8 +24,8 @@ Offers the following features:
   <td><b>Published</b></td>
 </tr>
 <tr>
-  <td><a href="https://drive.google.com/uc?export=download&id=0B-6rsj6uHlolY2FLSHhUYVJxakU">1.2.0.0</a></td>
-  <td>2016/01/12</td>
+  <td><a href="https://drive.google.com/open?id=0B-6rsj6uHlolUHFHa1N0UDFUMHM">1.3.0.0</a></td>
+  <td>2017/09/15</td>
 </tr>
 </table>
 
