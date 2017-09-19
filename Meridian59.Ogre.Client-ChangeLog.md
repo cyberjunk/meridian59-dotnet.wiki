@@ -1,3 +1,7 @@
+  * **Version 1.0.5.1** (????/??/??)
+    + Added more options for tweaking the camera: Collisions On/Off, Adjust Max-Zoom and Max-Pitch limits, Allow better control of camera aiming behavior (e.g. smoothness/delay) by distance and speed bars.
+    + Fixed M59 timestamp rollover
+
   * **Version 1.0.4.9** (????/??/??)
     + Rendering: Object name labels increased quality, scaling and performance
     + Rendering: Moon and Sun are now always enabled regardless of 'New Sky' setting in options
