@@ -10,13 +10,11 @@ Make sure to check out the old <a href="https://github.com/cyberjunk/meridian59-
 [[/images/ogreclient1.png]]
 
 ## Requirements
-  * Windows Vista or later
+  * Windows 7 or later
   * A SSE2 capable CPU (Intel P4/AMD Athlon64 - or later, Athlon XP is NOT supported)
   * 32-Bit color displaysettings
   * DirectX 9.0c compatible GPU
-  * <a href="https://www.microsoft.com/en-US/download/details.aspx?id=48130">Microsoft .NET 4.5.1 or later</a>
-  * <a href="https://www.microsoft.com/en-US/download/details.aspx?id=40784">Visual C++ Redistributable Packages for Visual Studio 2013</a>
-  * <a href="https://www.microsoft.com/en-us/download/details.aspx?id=35&44F86079-8679-400C-BFF2-9CA5F2BCBDFC=1">DirectX End-User Runtime Web Installer </a>
+  * <a href="https://www.microsoft.com/en-US/download/details.aspx?id=48130">Microsoft .NET 4.7.1 or later</a>
 
 ## Changelog
 See <a href="https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre.Client-ChangeLog">wiki</a>
