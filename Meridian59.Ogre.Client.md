@@ -19,14 +19,6 @@ Make sure to check out the old <a href="https://github.com/cyberjunk/meridian59-
 ## Changelog
 See <a href="https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre.Client-ChangeLog">wiki</a>
 
-## How-To Run
- + Make sure you fulfill the requirements (Software/Hardware).
- + Download the latest available build for your server (101/102 or 103)
- + Extract the folder in the zip to a location your user has full access to (e.g. Desktop, Documents, ...)
- + Run *Meridian59.Ogre.Client.exe* from either *x86* or *x64* subfolder.ions are set.
- + Login and enjoy.
- + If you experience any issues, make sure to read the *Issues/FAQ* chapter below.
-
 ## Engine
 This client builds upon an open-source engine stack which is hosted in another github <a href="https://github.com/cyberjunk/meridian59-engine">repository</a>.
 It is linked as a submodule in folder *Engine*.
