@@ -1,3 +1,8 @@
+  * **Version 1.0.5.4** (2018/08/29)
+    + UI: Dropping items from the inventory to containers like chests is now possible by simple dragging'n'droping the item onto opened chests contents list.
+    + Other: Fixed a bug that could have caused slowed down movement speeds especially on low-end CPU systems.
+    + Other: Support for new dynamic movement speed adjustements sent by the server (boost/slowdown effects).
+
   * **Version 1.0.5.1** (????/??/??)
     + Added more options for tweaking the camera: Collisions On/Off, Adjust Max-Zoom and Max-Pitch limits, Allow better control of camera aiming behavior (e.g. smoothness/delay) by distance and speed bars.
     + Fixed M59 timestamp rollover
