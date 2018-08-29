@@ -3,7 +3,7 @@
 ## Description
 A new 3D client for the classic MMORPG <a href="http://www.meridian59.com">Meridian 59</a> and <a href="http://openmeridian.org">OpenMeridian</a>. The client still has alpha state, but it has become almost fully playable by now. Except for a few 3D models (with particles) and some new roomtextures this client builds on the legacy (BGF, ROO, WAV) resources. Make sure to check out the <a href="https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre.Client-Videos">videos</a>.
 
-<img src="https://googledrive.com/host/0B-6rsj6uHlolV2ZGMjNQLUZiLXc/ogreclient_newscreen1.PNG" alt="Screenshot" />
+[[/images/ogreclient1.png]]
 
 ## Requirements
   * Windows Vista or later
