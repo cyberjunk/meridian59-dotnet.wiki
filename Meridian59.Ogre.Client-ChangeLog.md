@@ -1,3 +1,7 @@
+  * **Version 1.0.5.5** (2018/08/31)
+    + Other: Fixed any latency above 1000ms shown incorrectly
+    + Other: Added UDP pinging support for 105/112 to detect UDP transmission blocks for switch to TCP.
+
   * **Version 1.0.5.4** (2018/08/29)
     + UI: Dropping items from the inventory to containers like chests is now possible by simple dragging'n'droping the item onto opened chests contents list.
     + Other: Fixed a bug that could have caused slowed down movement speeds especially on low-end CPU systems.
