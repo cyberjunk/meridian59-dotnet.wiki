@@ -1,64 +1,23 @@
 # Meridian59.Ogre.Client
 
 ## Description
-A new 3D client for the classic MMORPG <a href="http://www.meridian59.com">Meridian 59</a> and <a href="http://openmeridian.org">OpenMeridian</a>. The client still has alpha state, but it has become almost fully playable by now. Except for a few 3D models (with particles) and some new roomtextures this client builds on the legacy (BGF, ROO, WAV) resources. Make sure to check out the <a href="https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre.Client-Videos">videos</a>.
+A new 3D client for the classic MMORPG Meridian 59. Developed in cooperation with the projects [MeridianNext](https://meridiannext.com) and [Meridian59de](https://meridian59.de) which it is most compatible with.
 
-<img src="https://googledrive.com/host/0B-6rsj6uHlolV2ZGMjNQLUZiLXc/ogreclient_newscreen1.PNG" alt="Screenshot" />
+## History
+Make sure to check out the old <a href="https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre.Client-Videos">videos</a> showing a lot of early stages of the client.
+
+## Screenshot
+[[/images/ogreclient1.png]]
 
 ## Requirements
-  * Windows Vista or later
+  * Windows 7 or later
   * A SSE2 capable CPU (Intel P4/AMD Athlon64 - or later, Athlon XP is NOT supported)
   * 32-Bit color displaysettings
   * DirectX 9.0c compatible GPU
-  * <a href="https://www.microsoft.com/en-US/download/details.aspx?id=48130">Microsoft .NET 4.5.1 or later</a>
-  * <a href="https://www.microsoft.com/en-US/download/details.aspx?id=40784">Visual C++ Redistributable Packages for Visual Studio 2013</a>
-  * <a href="https://www.microsoft.com/en-us/download/details.aspx?id=35&44F86079-8679-400C-BFF2-9CA5F2BCBDFC=1">DirectX End-User Runtime Web Installer </a>
-  
-
-## Downloads
-<table>
-<tr>
-<td>
-  <b>OpenMeridian/103</b>
-  <table>
-  <tr>
-    <td>Version</td>
-    <td>Published</td>
-  </tr>
-  <tr>
-    <td><a href="http://openmeridian.org/patcher/">1.0.4.0</a></td>
-    <td>2015/10/17</td>
-  </tr>
-  </table>
-</td>
-<td>
-  <b>Meridian59/101</b>
-  <table>
-  <tr>
-    <td>Version</td>
-    <td>Published</td>
-  </tr>
-  <tr>
-    <td><a href="https://googledrive.com/host/0B-6rsj6uHlolUWdqRHFnWGNma2M/Meridian59.Ogre.Client/1.0.3.8/OgreClient-VANILLA.zip">1.0.3.8</a></td>
-    <td>2015/07/24</td>
-  </tr>
-  </table>
-</td>
-</tr>
-</table>
-
-<a href="https://googledrive.com/host/0B-6rsj6uHlolX2pYSlVmV1BBdk0">All downloads</a>
+  * <a href="https://www.microsoft.com/en-US/download/details.aspx?id=48130">Microsoft .NET 4.7.1 or later</a>
 
 ## Changelog
 See <a href="https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre.Client-ChangeLog">wiki</a>
-
-## How-To Run
- + Make sure you fulfill the requirements (Software/Hardware).
- + Download the latest available build for your server (101/102 or 103)
- + Extract the folder in the zip to a location your user has full access to (e.g. Desktop, Documents, ...)
- + Run *Meridian59.Ogre.Client.exe* from either *x86* or *x64* subfolder.ions are set.
- + Login and enjoy.
- + If you experience any issues, make sure to read the *Issues/FAQ* chapter below.
 
 ## Engine
 This client builds upon an open-source engine stack which is hosted in another github <a href="https://github.com/cyberjunk/meridian59-engine">repository</a>.
