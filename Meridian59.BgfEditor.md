@@ -1,7 +1,7 @@
 ## Description
 BgfEditor is a tool designed to handle BGF files. BGF files are containers storing compressed images and additional data. 
 
-<img src="https://drive.google.com/uc?export=download&id=0B-6rsj6uHlolR1JmbGhScDV4TEk" alt="Screenshot" />
+[[/images/bgfeditor1.png]]
 
 ## Details
 Offers the following features:
@@ -33,7 +33,7 @@ Offers the following features:
 <a href="https://drive.google.com/uc?export=download&id=0B-6rsj6uHlolWENVaWMteFRMQ28">Download</a> the Meridian 59 default palette in GIMP palette format (.gpl).
 
 ## More Screenshots
-<img src="https://drive.google.com/uc?export=download&id=0B-6rsj6uHlolWEFqZHVvN2hVQWs" alt="Screenshot" />
+[[/images/bgfeditor2.png]]
 
 ## Changelog
 **1.2.0.0**
