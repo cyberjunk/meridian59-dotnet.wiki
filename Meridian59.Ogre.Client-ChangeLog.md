@@ -1,3 +1,8 @@
+  * **Version 1.0.5.6** (2018/??/??)
+    + Other: Water wading sound is now played when moving on water sectors
+    + Other: Height differences are now immediately applied for teleports (improves some in-map door transitions)
+    + Other: Movement collision detection has been completely rewritten based on the new 105/112 server code for it
+
   * **Version 1.0.5.5** (2018/08/31)
     + Other: Fixed any latency above 1000ms shown incorrectly
     + Other: Added UDP pinging support for 105/112 to detect UDP transmission blocks for switch to TCP.
