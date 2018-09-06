@@ -2,8 +2,9 @@
     + Other: Water wading sound is now played when moving on water sectors
     + Other: Height differences are now immediately applied for teleports
     + Other: Collision detection has been rewritten (based on the new 105/112 server code)
-    + Other: Fixed water shader showing incorrect water direction for water on walls
-    + Other: Implemented 'Flashing' object animation (e.g. for detect invisible)
+    + Rendering: Fixed water shader showing incorrect water flow direction for water on walls
+    + Rendering: Implemented 'Flashing' object animation (e.g. for detect invisible)
+    + UI: Added 'Password Change' feature in Options window
     + ...
 
   * **Version 1.0.5.5** (2018/08/31)
