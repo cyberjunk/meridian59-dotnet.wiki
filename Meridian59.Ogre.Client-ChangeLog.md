@@ -5,6 +5,7 @@
     + Rendering: Fixed water shader showing incorrect water flow direction for water on walls
     + Rendering: Implemented 'Flashing' object animation (e.g. for detect invisible)
     + UI: Added 'Password Change' feature in Options window
+    + UI: Game settings such as 'Grouping', 'Temporary Angel' and others are now correctly hidden until logged in/usable
     + UI: Fixed a bug preventing copy&paste in alias/groups editboxes in Options (only x64)
     + UI: Selected text is not correctly removed when text is pasted into editboxes
     + ...
