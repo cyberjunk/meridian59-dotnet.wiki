@@ -6,6 +6,7 @@
     + Rendering: Implemented 'Flashing' object animation (e.g. for detect invisible)
     + UI: Added 'Password Change' feature in Options window
     + UI: Fixed a bug preventing copy&paste in alias/groups editboxes in Options (only x64)
+    + UI: Selected text is not correctly removed when text is pasted into editboxes
     + ...
 
   * **Version 1.0.5.5** (2018/08/31)
