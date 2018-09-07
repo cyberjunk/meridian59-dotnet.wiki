@@ -4,6 +4,7 @@
     + Other: Collision detection has been rewritten (based on the new 105/112 server code)
     + Rendering: Fixed water shader showing incorrect water flow direction for water on walls
     + Rendering: Implemented 'Flashing' object animation (e.g. for detect invisible)
+    + Rendering: Fixed ONCE animations (attacks/casts) not visible while moving (due being overlapped)
     + UI: Added 'Password Change' feature in Options window
     + UI: Game settings such as 'Grouping', 'Temporary Angel' and others are now correctly hidden until logged in/usable
     + UI: Fixed a bug preventing copy&paste in alias/groups editboxes in Options (only x64)
