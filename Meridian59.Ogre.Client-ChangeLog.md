@@ -5,6 +5,7 @@
     + Rendering: Fixed water shader showing incorrect water flow direction for water on walls
     + Rendering: Implemented 'Flashing' object animation (e.g. for detect invisible)
     + UI: Added 'Password Change' feature in Options window
+    + UI: Fixed a bug preventing copy&paste in alias/groups editboxes in Options (only x64)
     + ...
 
   * **Version 1.0.5.5** (2018/08/31)
