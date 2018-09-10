@@ -2,6 +2,7 @@
     + Other: Water wading sound is now played when moving on water sectors
     + Other: Height differences are now immediately applied for teleports
     + Other: Collision detection has been rewritten (based on the new 105/112 server code)
+    + Other: Optimized Sound/Music Handling (less RAM required)
     + Rendering: Fixed water shader showing incorrect water flow direction for water on walls
     + Rendering: Implemented 'Flashing' object animation (e.g. for detect invisible)
     + Rendering: Fixed ONCE animations (attacks/casts) not visible while moving (due being overlapped)
