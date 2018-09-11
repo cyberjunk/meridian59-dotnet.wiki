@@ -3,15 +3,17 @@
     + Other: Height differences are now immediately applied for teleports
     + Other: Collision detection has been rewritten (based on the new 105/112 server code)
     + Other: Optimized Sound/Music Handling (less RAM required)
+    + Other: Optimized GC handling
     + Rendering: Fixed water shader showing incorrect water flow direction for water on walls
     + Rendering: Implemented 'Flashing' object animation (e.g. for detect invisible)
     + Rendering: Fixed ONCE animations (attacks/casts) not visible while moving (due being overlapped)
     + Rendering: Implemented rain weather effect and improved snow weather effect
+    + Rendering: Improved mouseover and target effects
     + UI: Added 'Password Change' feature in Options window
     + UI: Game settings such as 'Grouping', 'Temporary Angel' and others are now correctly hidden until logged in/usable
     + UI: Fixed a bug preventing copy&paste in alias/groups editboxes in Options (only x64)
     + UI: Selected text is now correctly removed when text is pasted into editboxes
-    + UI: Aliases can now be assigned to ActionButtons by drag & drop 
+    + UI: Aliases can now be assigned to ActionButtons by drag & drop the alias icon 
     + ...
 
   * **Version 1.0.5.5** (2018/08/31)
