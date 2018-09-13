@@ -1,4 +1,4 @@
-  * **Version 1.0.5.6** (2018/??/??)
+  * **Version 1.0.5.6** (2018/09/13)
     + Other: Water wading sound is now played when moving on water sectors
     + Other: Height differences are now immediately applied for teleports
     + Other: Collision detection has been rewritten (based on the new 105/112 server code)
@@ -15,7 +15,6 @@
     + UI: Fixed a bug preventing copy&paste in alias/groups editboxes in Options (only x64)
     + UI: Selected text is now correctly removed when text is pasted into editboxes
     + UI: Aliases can now be assigned to ActionButtons by drag & drop the alias icon 
-    + ...
 
   * **Version 1.0.5.5** (2018/08/31)
     + Other: Fixed any latency above 1000ms shown incorrectly
