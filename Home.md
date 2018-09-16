@@ -1,9 +1,6 @@
 Welcome to Meridian 59 .NET wiki.
 
-# News
-
-### 29 August 2018
-New OgreClient 1.0.5.4 has been released, visit the [changelog](https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Ogre.Client-ChangeLog) for more details.
+# Older News
 
 ### 22 October 2015
 SpellBot 1.9.0.0 for OpenMeridian has been released. Visit the [wiki](https://github.com/cyberjunk/meridian59-dotnet/wiki/Meridian59.Bot.Spell) for downloads.
